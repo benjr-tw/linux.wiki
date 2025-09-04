@@ -57,6 +57,7 @@ dog.eat()
 ```
 </li>
 	<li>範例 : Cat 與 Dog 繼承 Animal 類別,但覆蓋其方法 Method.
+
 ```bash
 [root@localhost ~]# vi Overwrite.py
 class Animal:
