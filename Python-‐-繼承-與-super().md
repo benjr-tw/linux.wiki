@@ -99,6 +99,7 @@ class Cat(Animal):
 ```
 </li>
 	<li>範例 : Cat 與 Dog 繼承 Animal 類別,使用 Super().
+
 ```bash
 [root@localhost ~]# vi Supere.py
 class Animal:
