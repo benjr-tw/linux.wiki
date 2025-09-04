@@ -32,6 +32,7 @@ Logger <- Handler <- Formatter
 <ol>
 	<li>範例 : 
 先來看一下沒加上 logging.Filter 的時候.
+
 ```bash
 [root@localhost ~]# vi loggingFilter1.py
 import logging
