@@ -43,6 +43,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 <ul>
 	<li><strong>file.read()</strong>
+
 ```bash
 f1=open('PythonSample.txt','r')
 words = f1.read()
@@ -66,6 +67,7 @@ Taiwan number one
 </li>
 	<li><strong>file.readline()</strong>
 每次讀一行.
+
 ```bash
 f1=open('PythonSample.txt','r')
 words = f1.readline()
@@ -89,6 +91,7 @@ Python number one
 </li>
 	<li><strong>file.readlines()</strong>
 讀取的資料存放成 list (串列).
+
 ```bash
 f1=open('PythonSample.txt','r')
 for lines in f1.readlines():
@@ -114,6 +117,7 @@ Taiwan number one
 </li>
 	<li><strong>file.write()</strong>
 寫入檔案.
+
 ```bash
 f = open('PythoneWrite.txt', 'w')
 f.write("Write file")
@@ -134,6 +138,7 @@ Write file
 </li>
 	<li><strong>file.writelines()</strong>
 寫入檔案.其資料格式須為 list (陣列).
+
 ```bash
 f = open('PythoneWrite.txt', 'w')
 data1 = ["Python write file\n","Sample here"]
@@ -156,6 +161,7 @@ Sample here
 </li>
 	<li><strong>file.seek()</strong>
 有個指標來標記檔案目前在哪一行,指標在讀取所有資料後就會指向在檔案最後,再次去讀取檔案就讀不到資料(因為指標已經在最後了),須透過 seek()重新指定檔案的指標 (0 表示為檔案最前面).
+
 ```bash
 f1=open('PythonSample.txt','r')
 words = f1.read()
@@ -190,6 +196,7 @@ Taiwan number one
 </li>
 	<li><strong>file.tell()</strong>
 指出目前檔案指標( 0 表示檔案的最前面)在哪裡.
+
 ```bash
 f1=open('PythonSample.txt','r')
 words = f1.readline(3)
