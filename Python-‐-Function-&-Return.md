@@ -46,6 +46,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 <ul>
 	<li><strong>預設引數值</strong>
 使用預設 輸入參數 n=1 跟 m=1 .
+
 ```bash
 >>> def multi(n=1,m=1):
 ...     return n*m
