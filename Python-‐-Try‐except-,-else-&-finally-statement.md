@@ -34,6 +34,7 @@ finally:
 <ul>
 	<li><strong>except ZeroDivisionError:</strong>
 因為有發生 ZeroDivisionError 所以執行 except ZeroDivisionError 區塊.
+
 ```bash
 [root@localhost ~]# python3 try.py
 Input a number:1
@@ -113,6 +114,7 @@ BaseException
 </li>
 	<li><strong>except Exception as e:</strong>
 發生非  ZeroDivisionError 錯誤所以執行 except Exception as e 區塊.這邊會建立 名稱為 e 物件 (Object) 的 Exception 類別 (class) .
+
 ```bash
 [root@localhost ~]# python3 try.py
 Input a number:1
@@ -164,6 +166,7 @@ Complete
 </li>
 	<li><strong>finally:</strong>
 不管前面是否出現錯誤,最後都會執行這一區塊,也就是列印出字串 Complete .
+
 ```bash
 [root@localhost ~]# python3 try.py
 Input a number:1
