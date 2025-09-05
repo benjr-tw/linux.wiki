@@ -51,6 +51,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 <ul>
 	<li>list.append(x)
 透過 list 物件的 append 將資料插入在最後.
+
 ```bash
 >>> a.append('ben1')
 >>> a
@@ -61,6 +62,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 </li>
 	<li>list.insert(i, x)
 透過 list 物件的 insert 將資料插入到指定的位置
+
 ```bash
 >>> a.insert(2,'ben2')
 >>> a
@@ -80,6 +82,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 	<li>list.sort(*, key=None, reverse=False)
 將資料做排序.
 預設 reverse 為 False 資料 從小排到大 , 當為 True 時資料 從大排到小.
+
 ```bash
 >>> list1=[1,8,2,3,5]
 ```
