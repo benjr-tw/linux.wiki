@@ -34,6 +34,7 @@ Logger <- Handler <- Formatter
 <ol>
 	<li>範例 : 
 自行定義 levelFilter 類別,主要內容是會檢查錯誤訊息的級別是否高於 Warning (等級 : NOTSET &lt; DEBUG &lt; INFO &lt; WARNING &lt; ERROR &lt; CRITICAL) 才會顯示.
+
 ```bash
 [root@localhost ~]# vi filter1.py
 import sys
@@ -83,6 +84,7 @@ log.info('this is info-2')
 </li>
 	<li>範例 : 
 自行定義 stringFilter 類別,主要內容是會檢查訊息是否包含 abc 字串,無才會顯示.
+
 ```bash
 [root@localhost ~]# vi filter2.py
 import sys
