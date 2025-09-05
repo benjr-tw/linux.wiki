@@ -33,6 +33,7 @@ kwargs (keyword arguments) 有 3 種使用方式.
 </li>
 	<li><strong>extra</strong> - 在 formatter 來定義哪些資訊是透過字典 dict 資料型態物件來獲取.
 字典 dict 資料型態物件定義使用大括號{} 來表示為 dic ,內的格式為 key:valu ( pair 組成 並由逗點隔開) 如下.
+
 ```bash
  d = {'clientip': '192.168.0.1', 'user': 'fbloggs'}
 ```</li>
