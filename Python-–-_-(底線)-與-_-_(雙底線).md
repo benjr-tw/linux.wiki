@@ -108,6 +108,7 @@ print(a.data1)
 print(a.__data2)
 ```
 執行結果
+
 ```bash
 [root@localhost ~]# python3 underscore2.py
 1
