@@ -31,6 +31,7 @@ Logger <- Handler <- Formatter
 來看一下面範例.
 <ol>
 	<li>範例 : 使用 logging.basicConfig
+
 ```bash
 [root@localhost ~]# vi mylib.py
 import logging
@@ -139,6 +140,7 @@ logging.config.fileConfig('logging.conf')
 </li>
 	<li>範例 : 使用 logging.config.dictConfig
 參考範例 - https://rollbar.com/blog/logging-in-python/
+
 ```bash
 [root@localhost ~]# vi dictConfig.py
 import logging.config
