@@ -73,6 +73,7 @@ INFO:root:Finished
 ```
 </li>
 	<li>範例 : 使用 logging.config.fileConfig
+
 ```bash
 [root@localhost ~]# vi fileConfig.py
 import logging
