@@ -64,6 +64,7 @@ map(lambda parameter: expression, iterable)
 </li>
 	<li>range 型別的用法 – <a href="https://benjr.tw/104527" rel="noopener" target="_blank">https://benjr.tw/104527</a>
 其 Range 公式為:
+
 ```bash
 r[i] = start + step*i where i >= 0 and r[i] < stop.
 ```
@@ -73,6 +74,7 @@ range(10) = [ 1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 ]
 </li>
 	<li>範例 : 透過 filter 篩選特定的元素
 語法如下:
+
 ```bash
 >>> bigger5 = list(filter(lambda x: x > 5, range(10)))
 >>> print(bigger5)
