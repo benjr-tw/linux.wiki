@@ -33,6 +33,7 @@ Logger <- Handler <- Formatter
 <ol>
 	<li>範例 : 
 資料同時輸出到文字命令列與檔案,並使用相同的 Filter .
+
 ```bash
 [root@localhost ~]# vi logger_filter.py 
 import logging
@@ -96,6 +97,7 @@ dev_logger.addFilter(stringFilter())
 </li>
 	<li>範例 : 
 資料同時輸出到文字命令列與檔案,並使用不同的 Filter.
+
 ```bash
 [root@localhost ~]# vi lhandler_filter.py
 import logging
