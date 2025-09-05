@@ -156,6 +156,7 @@ Complete
 </li>
 	<li><strong>else:</strong>
 如錯誤發生會執行 else 區塊.
+
 ```bash
 [root@localhost ~]# python3 try.py
 Input a number:1
