@@ -69,6 +69,7 @@ print(sub(2,3))
 
 <ul>
 	<li>直接執行其 __name__ 的值為 __main__
+
 ```bash
 [root@localhost ~]# vi mod2.py
 print('__name__:' + __name__)
@@ -81,6 +82,7 @@ __name__:__main__
 
 </li>
 	<li>被引用其 __name__ 的值為 mod2(模組名稱)
+
 ```bash
 [root@localhost ~]# vi mod_test2.py
 import mod2
