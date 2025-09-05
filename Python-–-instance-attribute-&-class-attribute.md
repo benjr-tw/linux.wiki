@@ -51,6 +51,7 @@ Computer2: AMD  ,  512G
 <ul>
 	<li>實例屬性 (instance attribute) 又稱 資料屬性 (data attribute)
 範例中我們先建立了 customer2 物件並透過物件的 disk 屬性變更了屬性值.
+
 ```bash
 customer2.disk='512G'
 print ('Computer1:' , customer1.cpu , ' , ' ,customer1.disk)
@@ -64,6 +65,7 @@ Computer2: Intel  ,  512G
 </li>
 	<li>類別屬性 (class attribute)
 範例中我直接透過 類別名稱變更了屬性值.
+
 ```bash
 computer.cpu='AMD'
 print ('Computer1:' , customer1.cpu , ' , ' ,customer1.disk)
