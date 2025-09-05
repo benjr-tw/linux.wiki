@@ -7,6 +7,7 @@
 weak “internal use” indicator. E.g. from M import * does not import objects whose names start with an underscore.
 
 使用在 Class 時 from Module_Name import * 將不導入名稱有_ (底線)的函數.
+
 ```bash
 [root@localhost ~]# vi underscore_fun.py
 def add_data(data1 , data2):
@@ -79,6 +80,7 @@ used by convention to avoid conflicts with Python keyword, e.g. tkinter.Toplevel
 我們的命名可以使用 name_ 來避免跟 Python 的關鍵字衝突.
 
 以下是 python keyword 列表.
+
 ```bash
 [root@localhost ~]# python3
 Python 3.6.8 (default, Mar 25 2022, 11:15:52) 
@@ -93,6 +95,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 when naming a class attribute, invokes name mangling.
 <ol>
 	<li>使用在 Class 屬性 (Attribute) 使用 __attribute 這種命名規則時是不希望它被直接被存取. 
+
 ```bash
 [root@localhost ~]# vi underscore2.py
 class data:
@@ -123,6 +126,7 @@ print(a._data__data2)
 </li>
 	<li>避免 Class 子類別繼承時所發生的名稱衝突(name clashes).
 父子類別皆使用到 data 這個名稱的屬性.
+
 ```bash
 [root@localhost ~]# vi underscore3.py
 class C1:
