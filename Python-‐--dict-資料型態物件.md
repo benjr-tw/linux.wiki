@@ -46,6 +46,7 @@ Hynix 16G
 <ul>
 	<li><strong>get (method)</strong>
 如資料不存在會回傳 Error ,建議透過 dic 的 get (method) 來存取. 
+
 ```bash
 [root@localhost ~]# vi dic2.py
 Computer1={"CPU":"Intel" , "MEM":["Hynix 16G","Hynix 16G"] , "Disk":"Samsung"}
@@ -77,6 +78,7 @@ Not Found
 </li>
 	<li><strong>keys & values (method)</strong>
 要檢視 Key 值.
+
 ```bash
 [root@localhost ~]# vi dic4.py
 Computer1={"CPU":"Intel" , "MEM":["Hynix 16G","Hynix 16G"] , "Disk":"Samsung"}
