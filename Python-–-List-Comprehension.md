@@ -32,6 +32,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 <ul>
 	<li>範例 : 透過 map 創建一個 平方的 list
+
 ```bash
 >>> squares = list(map(lambda x: x**2, range(10)))
 >>> print(squares)
