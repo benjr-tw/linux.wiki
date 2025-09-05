@@ -78,12 +78,14 @@ dev_logger.critical('critical message')
 
 說明:
 Logger 物件使用 setLevel 時所有的 Handler 皆記錄相同的級別.
+
 ```bash
 dev_logger.setLevel(logging.DEBUG)
 ```
 </li>
 	<li>範例 : 
 資料同時輸出到文字命令列與檔案,並使用不同的 level.
+
 ```bash
 [root@localhost ~]# vi handler_level.py 
 import logging
