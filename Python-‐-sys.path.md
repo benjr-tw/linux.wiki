@@ -6,6 +6,7 @@ sys.path 是 python 可搜尋模組的路徑,其儲存資料格式為 list , 其
 
 <ul>
 	<li>範例 : 使用 PYTHONPATH 環境變數
+
 ```bash
 [root@localhost ~]# env PYTHONPATH='/root/ben' python3
 Python 3.6.8 (default, Mar 25 2022, 11:15:52) 
@@ -19,11 +20,13 @@ Type "help", "copyright", "credits" or "license" for more information.
 </li>
 	<li>範例 : 使用 .pth 檔案
 透過建立 .pth 檔案新增可搜尋模組的路徑
+
 ```bash
 [root@localhost ~]# vi ben.pth
 /rrot/ben
 ```
 這 .pth 檔案要放在哪裡? 透過 site.getusersitepackages 來檢視.
+
 ```bash
 >>> import site
 >>> site.getusersitepackages()
@@ -35,6 +38,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 [root@localhost ~]# cp ben.pth /root/.local/lib/python3.6/site-packages/
 ```
 重新進入 python 命令列就可以看到新增了 /root/ben 路徑.
+
 ```bash
 [root@localhost ~]# python3
 Python 3.6.8 (default, Mar 25 2022, 11:15:52) 
@@ -46,6 +50,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 </li>
 	<li>範例 : 透過 sys.path.append
+
 ```bash
 >>> sys.path.append('/root/ben1')
 >>> sys.path
@@ -53,6 +58,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 不過重新進入需再次使用 sys.path.append 讓路徑新增.
+
 ```bash
 >>> 
 [8]+  已停止               python3
