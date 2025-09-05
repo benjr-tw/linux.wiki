@@ -52,6 +52,7 @@ newlist = [expression for item in iterable if condition]
 <ul>
 	<li>map
 透過 lambda 匿名函式的方式來定義. 透過條件運算式計算出結果,其中的 iterable 為可疊代的物件(如 list 物件),語法如下:
+
 ```bash
 map(lambda parameter: expression, iterable)
 ```
