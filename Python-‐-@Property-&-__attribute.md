@@ -24,6 +24,7 @@ AttributeError: 'computer' object has no attribute 'CPU'
 __attribute 屬性 (Attribute) 存取需透過 @Property 包含 setter , getter 與 deleter 等方法 (Method) 來存取.
 <ul>
 	<li>範例: @Property 的使用與 getter.
+
 ```bash
 [root@localhost ~]# vi computer1.py
 class computer:
