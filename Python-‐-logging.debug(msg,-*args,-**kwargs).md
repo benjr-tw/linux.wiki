@@ -42,6 +42,7 @@ kwargs (keyword arguments) 有 3 種使用方式.
 </ul>
 
 看一下下面範例
+
 ```bash
 [root@localhost ~]# python3
 Python 3.6.8 (default, Mar 25 2022, 11:15:52) 
