@@ -36,6 +36,7 @@ NOTSET &lt; DEBUG &lt; INFO &lt; WARNING &lt; ERROR &lt; CRITICAL
 <ol>
 	<li>範例 : 
 資料同時輸出到文字命令列與檔案,並使用相同的 level.
+
 ```bash
 [root@localhost ~]# vi logger_level.py 
 import logging
