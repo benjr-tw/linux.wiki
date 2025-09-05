@@ -9,6 +9,7 @@
 這邊看一下 使用 Class 的方法來寫裝飾詞 (有分有無參數) ,參考範例 – https://www.maxlist.xyz/2019/12/07/python-decorator/
 <ul>
 	<li>範例 : 無參數
+
 ```bash
 [root@localhost ~]# vi classdecorator1.py
 import time
