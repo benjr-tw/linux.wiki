@@ -15,6 +15,7 @@ cls 使用在 @classmethod 的 method.
 
 <ul>
 	<li>範例 : self , cls 使用時機
+
 ```bash
 [root@localhost ~]# vi selfcls1.py
 class MethodTypes:
@@ -39,6 +40,7 @@ MethodTypes.classMethod('Ben10')
 m.instanceMethod('Ben20')
 ```
 執行結果
+
 ```bash
 [root@localhost ~]# python3 selfcls1.py
 Old Name:  Unknow
@@ -50,6 +52,7 @@ New Name:  Ben20
 
 說明:
 一般類的 method 需要實例才能使用,需傳入第一個參數為 self .
+
 ```bash
     def instanceMethod(self , name):
         self.lastname = name
@@ -66,6 +69,7 @@ Class Method 在 Class def 函式加上 @classmethod 代表是 ClassMethods(不�
 ```
 </li>
 	<li>範例 : self 與 cls 並不是關鍵字
+
 ```bash
 [root@localhost ~]# vi selfcls2.py
 class MethodTypes:
@@ -90,6 +94,7 @@ MethodTypes.classMethod('Ben10')
 m.instanceMethod('Ben20')
 ```
 執行結果
+
 ```bash
 [root@localhost ~]# python3 selfcls2.py
 Old Name:  Unknow
@@ -101,6 +106,7 @@ New Name:  Ben20
 
 說明:
 這是使用 it 取代前一範例的 self .
+
 ```bash
     def instanceMethod(it , name):
         it.lastname = name
@@ -108,6 +114,7 @@ New Name:  Ben20
         print('New Name: ' , it.lastname)
 ```
 這是使用 this 取代前一範例的 cls .
+
 ```bash
     @classmethod
     def classMethod(this , name):
