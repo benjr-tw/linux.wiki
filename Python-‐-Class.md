@@ -56,6 +56,7 @@ __init__() method (方法) 是 Class 預設 method 之一,會在建立 instance 
 </li>
 	<li>屬性 (Attribute)
 用來存放 Object 的資料.
+
 ```bash
         # Attribute
         self.brand = brand
