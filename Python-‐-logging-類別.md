@@ -33,6 +33,7 @@ Logger <- Handler <- Formatter
 使用以下範例來看一下這幾個物件的使用.
 <ol>
 	<li>範例 : 生成 Logger 的用法
+
 ```bash
 [root@localhost ~]# vi logger.py
 import logging
@@ -84,6 +85,7 @@ critical message
 ```
 </li>
 	<li>範例 : 生成 handler + setLevel 的用法
+
 ```bash
 [root@localhost ~]# vi handler.py 
 import logging
@@ -128,6 +130,7 @@ logger.addHandler(handler)
 ```
 </li>
 	<li>範例 : 生成 formatter 來變更改資料輸出格式的用法 
+
 ```bash
 [root@localhost ~]# vi formatter.py
 import logging
@@ -167,6 +170,7 @@ handler.setFormatter(formatter)
 ```
 </li>
 	<li>範例 : 生成 handler 來變更改資料輸出到檔案的用法 
+
 ```bash
 [root@localhost ~]# vi FileHandler.py 
 import logging
@@ -205,6 +209,7 @@ handler = logging.FileHandler('filehandler.log')
 ```
 </li>
 	<li>範例 : 生成不同 handler 來讓資料同時輸出到文字命令列與檔案的方法
+
 ```bash
 [root@localhost ~]# vi 2handler.py 
 import logging
