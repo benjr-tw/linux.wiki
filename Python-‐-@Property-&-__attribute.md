@@ -89,6 +89,7 @@ AttributeError: can't set attribute
 ```
 </li>
 	<li>範例: 增加 Property 的 setter 與 deleter
+
 ```bash
 [root@localhost ~]# vi computer2.py
 class computer:
@@ -126,6 +127,7 @@ del complete
 <ul>
 	<li><strong>getter</strong>
 執行
+
 ```bash
 print(customer1.CPU)
 ```
@@ -142,6 +144,7 @@ Intel
 </li>
 	<li><strong>setter</strong>
 執行 setter
+
 ```bash
 customer1.CPU = 'AMD'
 ```
@@ -169,6 +172,7 @@ AMD
 </li>
 	<li><strong>deleter</strong>
 執行
+
 ```bash
 del customer1.CPU
 ```
