@@ -54,6 +54,7 @@ REPR: This Computer brand is apple and Color is sliver.
 建構式 (Constructor) __init__() method (方法) 是 Class 預設 method 之一  ,會在建立 instance 後執行.
 
 需 self 參數(代表該物件的本身)，其他輸入參數使用逗號來區隔.
+
 ```bash
     def __init__(self , brand , color):
         # Attribute
@@ -68,6 +69,7 @@ Customer1=Computer("apple","sliver")
 </li>
 	<li><strong>__str__</strong>
 透過 str() 或是直接使用 print (instance) 時.
+
 ```bash
     def __str__(self):
        return f"STR: This Computer brand is {self.brand} and Color is {self.color}."
@@ -85,6 +87,7 @@ STR: This Computer brand is apple and Color is sliver.
 </li>
 	<li><strong>__repr__</strong>
 透過 repr() 時.
+
 ```bash
     def __repr__(self):
        return f"REPR: This Computer brand is {self.brand} and Color is {self.color}."
@@ -113,6 +116,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 <ul>
 	<li><strong>__str__</strong>
 建議使用於用戶端.
+
 ```bash
 >>> print(str(today))
 2022-05-18 21:07:11.455780
@@ -120,6 +124,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 </li>
 	<li><strong>__repr__</strong>
 建議使用於開發人員.
+
 ```bash
 >>> print(repr(today))
 datetime.datetime(2022, 5, 18, 21, 7, 11, 455780)
