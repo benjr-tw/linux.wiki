@@ -28,6 +28,7 @@ Range 依據參數有以下 2 種使用方式.
 	<li>class range(stop)
 range 可以只使用一個傳入參數 stop ,其他都使用預設值(start =1 與 step =1) .
 下面範例使用 Python 內建型別 list 顯示資料內容.
+
 ```bash
 >>> list(range(10))
 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
@@ -40,6 +41,7 @@ list(range(0))
 </li>
 	<li>class range(start, stop[, step])
 當 range 傳入 2個參數分別為 start 與 stop ,沒指定 step 時其預設值為 1.
+
 ```bash
 >>> list(range(1, 11))
 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
