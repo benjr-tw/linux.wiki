@@ -1,6 +1,7 @@
 測試環境為 CentOS 8 x86_64 (虛擬機)
 
 下面來看一下 Function 函數與 Return 回傳值的使用.
+
 ```bash
 [root@localhost ~]# python3
 Python 3.6.8 (default, Mar 25 2022, 11:15:52)
@@ -10,6 +11,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 <strong>function (def)</strong>
 透過 def 來建立 multi function ( 需輸入參數 n 跟 m ).
+
 ```bash
 >>> def multi(n,m):
 ...     print(n*m)
@@ -24,6 +26,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 <strong>Return</strong>
 使用 return 回傳值.
+
 ```bash
 >>> def multi(n,m):
 ...     return n*m
@@ -31,6 +34,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 執行結果.
+
 ```bash
 >>> print(multi(2,3))
 6
@@ -49,6 +53,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 執行結果.
+
 ```bash
 >>> print(multi())
 1
@@ -72,12 +77,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 </li>
 	<li><strong>關鍵字引數</strong>
 在呼叫函數時指定其參數名稱.
+
 ```bash
 >>> def multi(n=1,m=1):
 ...     return n*m
 ```
 
 執行結果.
+
 ```bash
 >>> print(multi(m=2))
 2
@@ -110,12 +117,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 <ul>
 	<li>範例 : 回傳數字( int , float ) ,字串( str )
 回傳字串( str )
+
 ```bash
 >>> def returnfun():
 ...     return "Test Result"
 ...
 ```
 執行結果.
+
 ```bash
 >>> result=returnfun()
 >>> result
@@ -125,12 +134,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 回傳數字( int ) 
+
 ```bash
 >>> def returnfun():
 ...     return 12
 ...
 ```
 執行結果.
+
 ```bash
 >>> result=returnfun()
 >>> result
@@ -140,12 +151,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 回傳浮點數( float ) 
+
 ```bash
 >>> def returnfun():
 ...     return 12.1
 ...
 ```
 執行結果.
+
 ```bash
 >>> result=returnfun()
 >>> result
@@ -155,12 +168,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 </li>
 	<li>範例 : 回傳串列( list )
+
 ```bash
 >>> def returnfun():
 ...     return [12.1 , 1 , "Test"]
 ...
 ```
 執行結果.
+
 ```bash
 >>> result=returnfun()
 >>> result
@@ -171,12 +186,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 </li>
 	<li>範例 : 回傳 元組 ( tuple )
 Tuple 跟 List 資料型態物件類似,但 Tuple 為 不可變（ Immutable） 使用者無法新增,刪除,修改其內容,並 使用 小括號表示為 Tuple 資料型態.
+
 ```bash
 >>> def returnfun():
 ...     return (1 , "test" , 1,5)
 ...
 ```
 執行結果.
+
 ```bash
 >>> result=returnfun()
 >>> result
@@ -187,12 +204,14 @@ Tuple 跟 List 資料型態物件類似,但 Tuple 為 不可變（ Immutable） 
 </li>
 	<li>範例 : 回傳字典( dict )
 dict ( dictionary ),資料是由 key (鍵值,可使用 括字串(str),整數(int)與浮點數(float) ) + Value (值,可以為任何東西).定義使用大括號{} 來表示為 dic ,內的格式為 key:valu ( pair 組成 並由逗點隔開)
+
 ```bash
 >>> def returnfun():
 ...     return {"v1":12.1 ,2:1 , "v3":"Test"}
 ...
 ```
 執行結果.
+
 ```bash
 >>> result=returnfun()
 >>> result
@@ -203,12 +222,14 @@ dict ( dictionary ),資料是由 key (鍵值,可使用 括字串(str),整數(int
 </li>
 	<li>範例 : 回傳多個資料
 回傳多個資料時一樣是 Tuple 資料型別.
+
 ```bash
 >>> def returnfun():
 ...     return 1 , "test"
 ...
 ```
 執行結果.
+
 ```bash
 >>> result=returnfun()
 >>> result
@@ -218,6 +239,7 @@ dict ( dictionary ),資料是由 key (鍵值,可使用 括字串(str),整數(int
 ```
 
 可以使用多個物件來承接資料.
+
 ```bash
 >>> result1 , result2 =returnfun()
 >>> result1
