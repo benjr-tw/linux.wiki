@@ -20,6 +20,7 @@ The function deletes the named attribute, provided the object allows it.
 參考範例 – https://clay-atlas.com/blog/2019/11/30/python-chinese-tutorial-function-setattr-getattr/
 
 這邊定義了 test 這個 class 包含 a 與 b 兩個屬性並給予值.
+
 ```bash
 [root@localhost ~]# python3
 Python 3.6.8 (default, Mar 25 2022, 11:15:52)
@@ -33,6 +34,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 <ul>
 	<li>範例 : hasattr
+
 ```bash
 >>> hasattr(test, 'a')
 True
@@ -46,6 +48,7 @@ False
 透過 hasattr 函數來檢視屬性是否存在,有回傳 True , 無回傳 False.
 </li>
 	<li>範例 : getattr
+
 ```bash
 >>> getattr(test, 'a')
 123
@@ -67,6 +70,7 @@ AttributeError: type object 'test' has no attribute 'c'
 如屬性不存在則回傳錯誤.
 
 透過下面方式可以先判斷物件的屬性是否存在,若不存在就新增該屬性.
+
 ```bash
 >>> getattr(test, "d", setattr(test, "d", "ddtest"))
 'ddtest'
@@ -76,6 +80,7 @@ AttributeError: type object 'test' has no attribute 'c'
 
 </li>
 	<li>範例 : setattr
+
 ```bash
 >>> setattr(test, 'a', 777)
 >>> setattr(test, 'b', 'yesterday')
@@ -99,6 +104,7 @@ AttributeError: type object 'test' has no attribute 'c'
 
 </li>
 	<li>範例 : delattr
+
 ```bash
 >>> hasattr(test, 'a')
 True
