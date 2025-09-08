@@ -3,6 +3,7 @@
 測試環境為 CentOS 8 x86_64 , 參考範例 - https://towardsdatascience.com/simplify-your-functions-with-functools-partial-and-singledispatch-b7071f7543bb
 
 <h3><strong>Function</strong></h3>
+
 ```bash
 [root@localhost ~]# vi fun.py
 def process_data(data):
