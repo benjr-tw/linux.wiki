@@ -54,7 +54,8 @@ keywords = kw_model.extract_keywords(full_text, keyphrase_ngram_range=(1, 3), st
 </li>
 </ul>
 執行結果
-![alt](https://github.com/benjr-tw/linux/blob/main/keybert01.png)
+
+![alt](https://github.com/benjr-tw/linux/blob/main/keybert01.png?raw=true)
 
 回傳值為 list 物件.
 
