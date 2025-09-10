@@ -15,6 +15,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 <h3><strong>使用密碼方式進行連線</strong></h3>
+
 ```bash
 import paramiko
 username = "root"
