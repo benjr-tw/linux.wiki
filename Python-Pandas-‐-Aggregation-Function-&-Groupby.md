@@ -67,6 +67,7 @@ Pandas 的集合計算函數
 <ul>
 	<li><strong>count()</strong>	
 Returns count for each group
+
 ```bash
 >>> df[['Chinese','English','Math']].count()
 Chinese    4
@@ -80,6 +81,7 @@ Returns size for each group
 </li>
 	<li><strong>sum()</strong>	
 Returns total sum for each group
+
 ```bash
 >>> df[['Chinese','English','Math']].sum()
 Chinese    306
@@ -89,6 +91,7 @@ Math       331
 </li>
 	<li><strong>mean()</strong>
 Returns mean for each group. Same as average()
+
 ```bash
 >>> df[['Chinese','English','Math']].mean()
 Chinese    76.50
@@ -111,6 +114,7 @@ Standard error of the mean of groups
 </li>
 	<li><strong>describe()</strong>
 回傳數值的統計資料.
+
 ```bash
 >>> df.describe()
          Chinese    English        Math
