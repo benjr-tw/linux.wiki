@@ -29,7 +29,7 @@ py : �L�k���� 'py' ���J�O�_�� Cmdlet�B���ơB�
     + FullyQualifiedErrorId : CommandNotFoundException
  
 ERROR: Job failed: exit status 1
-[/php]
+```
 
 後來才知道安裝 Python 在 Windows 下需要特別注意路徑問題,參考文章 - https://ithelp.ithome.com.tw/articles/10210071
 
