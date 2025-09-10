@@ -44,11 +44,13 @@ ERROR: Job failed: exit status 1
 
 </li>
 	<li>都勾選
+
 ![alt](https://github.com/benjr-tw/linux/blob/main/wpython011.png?raw=true)
 
 
 </li>
 	<li>勾選 Installa Python 3.12 for all users 與 Associate files with Python ,並選擇自訂路徑 Customize install location 為 c:\Python312
+
 ![alt](https://github.com/benjr-tw/linux/blob/main/wpython012.png?raw=true)
 
 </li>
@@ -57,11 +59,13 @@ ERROR: Job failed: exit status 1
 <H3><strong>環境變數設定</strong></H3>
 <ul>
 	<li>接下來把這個路徑加到 Windows 的 PATH ,在 系統 / 進階系統設定 / 進階 / 環境變數
+
 ![alt](https://github.com/benjr-tw/linux/blob/main/wpython001.png?raw=true)
 
 
 </li>
 	<li>編輯 Path 並新增 C:\Python312
+
 ![alt](https://github.com/benjr-tw/linux/blob/main/wpython002.png?raw=true)
 
 </li>
@@ -90,4 +94,4 @@ Executing "step_script" stage of the job script
 $ python hello.py Ben
 Hello Ben
 Job succeeded
-[/php]
+```
