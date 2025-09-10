@@ -34,6 +34,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 <h3><strong>stack 函數</strong></h3>
+
 ```bash
 >>> df.stack()
 0  Staff        Ben
