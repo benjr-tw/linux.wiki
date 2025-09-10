@@ -44,7 +44,7 @@ A3       57       83    77
 <AxesSubplot:title={'center':'Pandas plot line'}>
 >>> plt.show()
 ```
-<a href="https://benjr.tw/wp-content/uploads/2023/02/matplotlib.pyplot01.png"><img src="https://benjr.tw/wp-content/uploads/2023/02/matplotlib.pyplot01.png" alt="" width="486" height="489" class="alignnone size-full wp-image-105441" /></a>
+![alt](https://github.com/benjr-tw/linux/blob/main/matplotlib.pyplot01.png?raw=true)
 
 長條圖
 ```bash
