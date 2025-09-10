@@ -52,7 +52,8 @@ A3       57       83    77
 <AxesSubplot:title={'center':'Pandas plot bar'}>
 >>> plt.show()
 ```
-<a href="https://benjr.tw/wp-content/uploads/2023/02/matplotlib.pyplot02.png"><img src="https://benjr.tw/wp-content/uploads/2023/02/matplotlib.pyplot02.png" alt="" width="465" height="473" class="alignnone size-full wp-image-105442" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/matplotlib.pyplot02.png?raw=true)
 
 橫條圖
 ```bash
@@ -60,7 +61,8 @@ A3       57       83    77
 <AxesSubplot:title={'center':'Pandas plot barh'}>
 >>> plt.show()
 ```
-<a href="https://benjr.tw/wp-content/uploads/2023/02/matplotlib.pyplot03.png"><img src="https://benjr.tw/wp-content/uploads/2023/02/matplotlib.pyplot03.png" alt="" width="484" height="475" class="alignnone size-full wp-image-105449" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/matplotlib.pyplot03.png?raw=true)
 
 圓餅圖
 ```bash
@@ -69,4 +71,5 @@ array([<AxesSubplot:ylabel='Chinese'>, <AxesSubplot:ylabel='English'>,
        <AxesSubplot:ylabel='Math'>], dtype=object)
 >>> plt.show()
 ```
-<a href="https://benjr.tw/wp-content/uploads/2023/02/matplotlib.pyplot04.png"><img src="https://benjr.tw/wp-content/uploads/2023/02/matplotlib.pyplot04.png" alt="" width="1461" height="625" class="alignnone size-full wp-image-105450" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/matplotlib.pyplot04.png?raw=true)
