@@ -147,6 +147,7 @@ array([68, 63, 65])
 </li>
 	<li><strong>DataFrame.columns</strong>
 DataFrame.columns 看欄位名稱
+
 ```bash
 >>> data.columns
 Index(['Chinese', 'English', 'Math'], dtype='object')
@@ -154,6 +155,7 @@ Index(['Chinese', 'English', 'Math'], dtype='object')
 </li>
 	<li><strong>DataFrame.index</strong>
 DataFrame.index 看 index
+
 ```bash
 >>> data.index
 Index(['Ben', 'Alex', 'Jeff'], dtype='object')
