@@ -7,7 +7,7 @@ WSL2 使用 Hyper-V 的虛擬化技術來運行,透過 VMware Fusion 運行 Wind
 
 WSL2 的架構
 
-![alt](https://github.com/benjr-tw/linux/blob/main/WSL2_0034.png?raw=true)
+![alt](https://github.com/benjr-tw/linux/blob/main/WSL2.png?raw=true)
 
 
 目前 WSL2 非正式版本,須使用 Windows 10 Insider Preview Builds 的版本.
