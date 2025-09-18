@@ -27,11 +27,17 @@ ls 指令 - <a href="http://benjr.tw/24108" target="_blank" rel="noopener norefe
 "^-" : 找出 - (- 表示為檔案,d 表示為目錄)的字符串在行首
 
 <strong>awk 'END{print "Number of files："NR}'</strong>
+
 awk '條件類型1{動作1} 條件類型2{動作2} ...' filename
+
 條件類型是 END , 動作 是 print
+
 print 的功能是將欄位資料列出來
+
 單純顯示出 "Number of files："(只顯示""內的字串,不包含"")
+
 NR 表示 awk 所處理的資料是到 "第幾行" 了
+
 filename 沒有指定是因為我們用了 | (pipeline) ,所以前面 #ls -laR |grep "^-" 處理完的資料會交由 awk 繼續處理.
 
 ```bash
