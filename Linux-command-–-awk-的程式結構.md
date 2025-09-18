@@ -131,9 +131,15 @@ root@ubuntu:~# ll | awk '$5>4096 {print $5}'
 5226
 ```
 可用的 awk 的邏輯運算字元
+
 <strong>></strong> (大於)
+
 <strong><</strong> (小於)
+
 <strong>>=</strong> (大於或等於)
+
 <strong><=</strong> (小於或等於)
+
 <strong>==</strong> (等於)
+
 <strong>!=</strong> (不等於)
