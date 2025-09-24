@@ -234,12 +234,14 @@ root@ubuntu:~# tcpdump icmp6
 
 <h3><strong>ipv6</strong></h3>
 預設 ipv4 , v6 封包都會看到,可以指定只看 ipv6 所產生的封包.
+
 ```bash
 root@ubuntu:~# tcpdump -i eth0 ip6
 ```
 
 <h3><strong>wireshark</strong></h3>
 - 不習慣用文字介面,還可以選擇圖示的 wireshark
+
 ```bash
 root@ubuntu:~# apt install wireshark
 root@ubuntu:~# wireshark
