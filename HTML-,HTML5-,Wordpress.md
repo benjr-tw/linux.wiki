@@ -41,10 +41,3 @@ HTML 重要的語法,在 HTML &lt;&gt; 代表的是標籤,但如果你真的只�
 
 其他顯示特殊字元可以參考 ASCII (American Standard Code for Information Interchange 電腦編碼)與 HTML 的對應表 http://www.ascii.cl/htmlcodes.htm
 </ul>
-
-<strong>HTML5+Wordpress</strong>
-使用 wordpress 架站,需要什麼技能嗎,除了基本的 html 還有 css, javascript, jquery, php, 那問題是要從哪裡開始學起,可以參考恆逸上課的內容去學。
-
-http://www.uuu.com.tw/Public/content/edm/120523_HTML5.htm
-
-裡面並沒有提到 PHP ,但打開 wordpress 的程式碼,可以看到不少皆使用 PHP 所撰寫.
