@@ -112,6 +112,6 @@ cd /backup/
 tar zcvf `date +%F`.tar.gz /backup/`date +%F`
 mutt -s "benjr.tw `date +%F` backup" -a /backup/`date +%F`.tar.gz benjr.tw@gmail.com < /root/mail.txt
 ```
-如果你還不滿意這 bash script 太陽春, Drupal 有提供 backup/restore 的 bash script 可共使用.<a href="http://drupal.org/node/59369" target="_blank" rel="noopener noreferrer"> http://drupal.org/node/59369</a>
+
 </li>
 </ul>
