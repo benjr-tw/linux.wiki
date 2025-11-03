@@ -39,11 +39,17 @@
 Preamble --&gt; 8 bytes * 8 = 64 bits
 Frame length --&gt; 1518 bytes (minimum) * 8 = 12144 bits
 Inter-frame gap --&gt; 12 bytes (minimum) * 8 = 96 bits
+
 運算公式如下:
+
 <strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;MAC Transmit Bit Rate (Connection Speed)
+
 Maximum Frame Rate = &nbsp;-----------------------------------------------------------------
 &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;(Preamble + Frame Length + Inter-frame Gap)</strong>
+
 = 1,000,000,000 / (64 + 12144 + 96)
+
 = 1,000,000,000 / 12304
+
 = <strong>81,274 frame per second (fps)</strong>
 和 SmartCounter 看到的81,274 一致,的確效能已經達到最大值了.
