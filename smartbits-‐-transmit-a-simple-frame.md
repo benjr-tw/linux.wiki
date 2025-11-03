@@ -22,14 +22,13 @@
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/smart13.png?raw=true)
 
-
 傳送完畢要看資料結果有 2 種, SmartCounters 和 SmartCapture 兩種使用時機皆不同.
 <ul>
-	<li>
-		<a href="http://benjr.tw/4313" target="_blank">SmartCounters</a> - 適合看個別的網路阜封包 packages 個數或是訊框 frame 以及整體效能時.
+	<li><a href="http://benjr.tw/4313" target="_blank">SmartCounters</a> - 適合看個別的網路阜封包 packages 個數或是訊框 frame 以及整體效能時.
 		這裡可以很清楚看到封包的傳送狀況,哪一些網路埠有收到這封包都可以一目了然,其中的 Tx 是傳送的封包,Rx 就是收到的封包, 不過封包的詳細內容就必須透過下面的 smartCapture 來觀看了.
 		
 		![alt](https://github.com/benjr-tw/linux/blob/main/smart14.png?raw=true)
+
 		</li>
 	<li>
 		<a href="http://benjr.tw/4321" target="_blank">SmartCapture</a> - 適合看 封包(packages)/訊框(frame) 的詳細內容<br />
