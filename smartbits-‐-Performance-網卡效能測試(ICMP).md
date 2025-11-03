@@ -45,6 +45,7 @@ Inter-frame gap --&gt; 12 bytes (minimum) * 8 = 96 bits
 <strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;MAC Transmit Bit Rate (Connection Speed)
 
 Maximum Frame Rate = &nbsp;-----------------------------------------------------------------
+
 &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;(Preamble + Frame Length + Inter-frame Gap)</strong>
 
 = 1,000,000,000 / (64 + 12144 + 96)
