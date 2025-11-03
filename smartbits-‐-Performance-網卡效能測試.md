@@ -1,8 +1,6 @@
 前面試過幾種封包的測試,我們還可以透過 smartbits 測試出較精準網卡速度,所需要的 Server 必須要有兩個網路埠. smartbits 所需的網路埠也一樣是兩個而實際的接圖如下:
 
-![alt](https://github.com/benjr-tw/linux/blob/main/?raw=true)
-
-<a href="http://benjr.tw/wp-content/uploads/2013/11/performance11.png"><img class="alignnone size-full wp-image-4386" alt="performance11" src="http://benjr.tw/wp-content/uploads/2013/11/performance11.png" width="374" height="266" /></a>
+![alt](https://github.com/benjr-tw/linux/blob/main/performance11.png?raw=true)
 
 在開始前你必須先知道大概 smartbits 的 SmartWindow - <a href="http://benjr.tw/4208" target="_blank">http://benjr.tw/4208</a>,transmit Setup - <a href="http://benjr.tw/4329" target="_blank">http://benjr.tw/4329</a> 和 SmartCounters - <a href="http://benjr.tw/4313" target="_blank">http://benjr.tw/4313</a> 的使用方式.設定大概需要以列幾步驟:
 <ul>
