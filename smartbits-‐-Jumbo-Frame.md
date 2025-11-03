@@ -2,7 +2,7 @@ Smartbits 也可以用來測試 JumboFrame ,先來談談什麼是 Jumbo frame �
 
 <a href="http://benjr.tw/wp-content/uploads/2013/11/frame.png"><img src="http://benjr.tw/wp-content/uploads/2013/11/frame.png" alt="frame" width="597" height="180" class="alignnone size-full wp-image-4372" /></a>
 
-	先來看一下 Layer 2 Frame 的格式,有哪些資料:
+先來看一下 Layer 2 Frame 的格式,有哪些資料:
 <ul>
 	<li>
 		<strong>Destination MAC address :</strong>
