@@ -30,10 +30,10 @@
 		![alt](https://github.com/benjr-tw/linux/blob/main/smart14.png?raw=true)
 
 		</li>
-	<li>
-		<a href="http://benjr.tw/4321" target="_blank">SmartCapture</a> - 適合看 封包(packages)/訊框(frame) 的詳細內容<br />
+	<li><a href="http://benjr.tw/4321" target="_blank">SmartCapture</a> - 適合看 封包(packages)/訊框(frame) 的詳細內容<br />
 		要使用 SmartCapture 必須在按下 Burst 前選擇要紀錄的網路阜並在該網路阜點選右鍵,選擇 &quot;Start Capture&quot; 即可將接下來傳輸和接收到的 封包/訊框 記錄下來.
-		
+
 		![alt](https://github.com/benjr-tw/linux/blob/main/smart15_0.png?raw=true)
+
 	</li>
 </ul>
