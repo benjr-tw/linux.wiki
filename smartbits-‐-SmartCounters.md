@@ -20,52 +20,97 @@ Smart Counters 的視窗可以區分為2主區塊.
 ![alt](https://github.com/benjr-tw/linux/blob/main/smart09.png?raw=true)
 
 透過 SmartCounters 的 Port Statistics 可以看到我們跑出來的結果,內容如下,很多這邊暫時不先說明,有遇到最詳加說明.
+
 &quot;Tx Frames&quot; 
+
 &quot; Rx Frames&quot; 
+
 &quot; Tx Bytes&quot; 
+
 &quot; Rx Bytes&quot; 
+
 &quot; Tx Triggers&quot; 
+
 &quot; Rx Triggers&quot; 
+
 &quot; CRC Errors&quot; 
+
 &quot; OverSize&quot; 
+
 &quot; Frag/UnderSize&quot; 
+
 &quot; Tx From Stack&quot; 
+
 &quot; Rx To Stack&quot; 
+
 &quot; ARP Replies Sent&quot; 
+
 &quot; ARP Requests Sent&quot; 
+
 &quot; ARP Replies Received&quot; 
+
 &quot; ARP Requests Received&quot; 
+
 &quot; Gratuitous ARP Received&quot; 
+
 &quot; PING Replies Sent&quot; 
+
 &quot; PING Requests Sent&quot; 
+
 &quot; PING Replies Received&quot; 
+
 &quot; PING Requests Received&quot; 
+
 &quot; Signature Frames Sent&quot; 
+
 &quot; Signature Frames Received&quot; 
+
 &quot; Data Integrity Errors&quot; 
+
 &quot; VLAN Frames Received&quot; 
+
 &quot; Jumbo Frames Received&quot; 
+
 &quot; Pause Frames Received&quot; 
+
 &quot; IPv4 Frames Received&quot; 
+
 &quot; IPv4 Checksum Error&quot; 
 
 &quot; IPv6 - Rx Frames&quot; 
+
 &quot; IPv6 - Payload Length Error&quot; 
+
 &quot; IPv6 - Solicitation Sent&quot; 
+
 &quot; IPv6 - Solicitation Received&quot; 
+
 &quot; IPv6 - Advertisement Sent&quot; 
+
 &quot; IPv6 - Advertisement Received&quot; 
+
 &quot; IPv6 - PING Reply Sent&quot; 
+
 &quot; IPv6 - PING Reply Received&quot; 
+
 &quot; IPv6 - PING Request Sent&quot; 
+
 &quot; IPv6 - PING Request Received&quot; 
 
 &quot; IGMP - TX Frames&quot; 
+
 &quot; IGMP - RX Frames&quot; 
+
 &quot; IGMP - Joined Groups&quot; 
+
 &quot; IGMP - Leave Groups&quot; 
+
 &quot; IGMP - Unknown Type Frames&quot; 
+
 &quot; IGMP - RX IP Checksum Errors&quot; 
+
 &quot; IGMP - RX Checksum Errors&quot; 
+
 &quot; IGMP - RX Length Error Packet&quot; 
+
 &quot; IGMP - RX Group w/Wrong Version&quot;
