@@ -170,7 +170,13 @@ graph TD;
 
 顯示結果
 
-![alt](https://github.com/benjr-tw/linux/blob/main/markdown006.png?raw=true)
+```mermaid
+graph TD;
+  A-->B;
+  A-->C;
+  B-->D;
+  C-->D;
+```
 
 更多關於 mermaid 請參考 - https://mermaid.js.org/intro/ 或是可以線上編輯 - https://mermaid.live/edit#
 
@@ -186,7 +192,12 @@ graph TD;
 ```
 顯示結果
 
-![alt](https://github.com/benjr-tw/linux/blob/main/markdown007.png?raw=true)
+| Markdown             | Simple               | Table           |
+| :------------------- | :------------------- |:--------------- |
+| left-aligned column  | column               | column          |
+| $100                 | $100                 | $100            |
+| $10                  | $10                  | $10             |
+| $1                   | $1                   | $1              |
 
 ### image or video
 上傳後的相片與影片尺寸可以透過 {width 與 height} 來設定.
@@ -215,4 +226,15 @@ graph TD;
 
 顯示結果
 
-![alt](https://github.com/benjr-tw/linux/blob/main/markdown_mix.png?raw=true)
+![1. Fruit
+   * Apple
+   * Orange
+
+    ```
+    test
+    ```
+
+   * Banana
+2. Dairy
+    * Milk
+    * Cheese
