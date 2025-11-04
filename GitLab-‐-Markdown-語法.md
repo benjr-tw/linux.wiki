@@ -3,11 +3,13 @@ GitLab 的 Readme.md 或是 wiki 是使用 Markdown 語法來編輯,下面來看
 <h3><strong>HTML - H1 ~ H6</strong></h3>
 
 使用 # (H1) , ## (H2) ... 依此類推
+
 ```bash
 # H1
 ## H2
 ###### H6
 ```
+
 顯示結果
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown001.png?raw=true)
@@ -30,6 +32,7 @@ __double underscores__
 ```
 
 同 HTML 的
+
 ```bash
 <em>single asterisks</em>
 
@@ -61,6 +64,7 @@ __double underscores__
    1. Next ordered sub-list item
 4. And another item.
 ```
+
 顯示結果
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown002.png?raw=true)
@@ -76,6 +80,7 @@ __double underscores__
 + [ ] To-Do2
 + [ ] To-Do3
 ```
+
 顯示結果
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown003.png?raw=true)
@@ -132,6 +137,7 @@ graph TD;
   C-->D;
 ```
 ```
+
 顯示結果
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown006.png?raw=true)
