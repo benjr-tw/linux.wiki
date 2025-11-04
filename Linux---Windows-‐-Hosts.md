@@ -18,10 +18,12 @@ root@benjr:~# hostname benjr
 設定永久的 hostname<br />
 <ul>
 	<li><strong>RHEL</strong>
+
 ```bash
 root@benjr:~# vi /etc/sysconfig/network
 HOSTNAME=benjr
 ```
+
 </li>
 	<li><strong>Ubuntu</strong>
 
