@@ -158,20 +158,18 @@ System.out.println("Hello Word");
 
 ###Diagrams and flowcharts
 
-```bash
-```mermaid
+\`\`\`mermaid
 graph TD;
   A-->B;
   A-->C;
   B-->D;
   C-->D;
-```
-```
+\`\`\`
 
 顯示結果
 
 ```mermaid
-  graph TD;
+   graph TD;
       A-->B;
       A-->C;
       B-->D;
