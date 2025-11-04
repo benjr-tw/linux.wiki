@@ -9,15 +9,3 @@ Spirent TestCenter 主要是針對10G Ethernet 的產品來進行驗證, 安裝�
 在左方的 Test Configuration /All Port , All Devices (Hosts, Routers,...)開始設定我們的測試模式.<br />
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/testcenter03.png?raw=true)
-
-<strong>接下來的設定請參考</strong>
-<ul>
-	<li><strong>All Devices (Hosts, Routers,...)</strong> - <a href="http://benjr.tw/4733" target="_blank">http://benjr.tw/4733</a></li>
-	<li><strong>All Stream Blocks</strong> - <a href="http://benjr.tw/5351" target="_blank">http://benjr.tw/5351</a></li>
-        <li><strong>All Traffic Generators</strong> - <a href="http://benjr.tw/5408" target="_blank">http://benjr.tw/5408</a></li>
-	<li><strong>All Traffic Analyzers</strong></li>
-        <li><strong>All Ports</strong></li>
-	<li><strong>Ports</strong></li>
-	<li><strong>Settings</strong></li>
-	<li><strong>Performance 網卡效能測試 (Wizards RFC2544)</strong> - <a href="http://benjr.tw/8385" target="_blank">http://benjr.tw/8385</a></li>
-</ul>
