@@ -3,6 +3,7 @@
 這是測試 NIC 卡的,如果要測試 Switch 有什麼不同的嗎??其實最大的不同是 Switch 不用設定 IP .
 
 Switch 與 smartbits 所需的網路埠也一樣是兩個而實際的接圖如下:
+
 ![alt](https://github.com/benjr-tw/linux/blob/main/smartbits_switch.png?raw=true)
 
 在開始前你必須先知道大概 smartbits 的 <a href="http://benjr.tw/4208" target="_blank">SmartWindow</a>,<a href="http://benjr.tw/4329" target="_blank">transmit Setup</a> 和 <a href="http://benjr.tw/4313" target="_blank">SmartCounters</a> 的使用方式.設定大概需要以列幾步驟:
