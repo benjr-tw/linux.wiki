@@ -12,7 +12,9 @@ GitLab 的 Readme.md 或是 wiki 是使用 Markdown 語法來編輯,下面來看
 
 顯示結果
 
-![alt](https://github.com/benjr-tw/linux/blob/main/markdown001.png?raw=true)
+# H1
+## H2
+###### H6
 
 ### HTML - em & strong
 <ul>
