@@ -3,11 +3,14 @@
 測試版本為 CUDA Toolkit 8.0 ,在 Linux 下安裝請參考 <a href="http://benjr.tw/98666" target="_blank">http://benjr.tw/98666</a>
 
 要怎麼確認你的 Nvidia GPU 運作正常,可以先透過 lspci 檢視裝置是否正確顯示.
+
 ```bash
 root@benben:~# lspci | grep -i nvidia
 86:00.0 3D controller: NVIDIA Corporation Device 15f8 (rev a1)
 ```
+
 接著透過 Nvidia 所提供的 nvidia-smi（NVIDIA System Management Interface）工具檢查驅動程式與 GPU 的資訊.
+
 ```bash
 root@benben:~# nvidia-smi 
 Wed Nov  8 09:44:55 2017       
@@ -28,6 +31,7 @@ Wed Nov  8 09:44:55 2017
 |  No running processes found                                                 |
 +-----------------------------------------------------------------------------+
 ```
+
 常用參數
 <ul>
 	<li><strong>-L, --list-gpus</strong>
@@ -44,6 +48,7 @@ Wed Nov  8 09:44:55 2017
 </ul>
 
 <h3><strong>-d CLOCK</strong></h3>
+
 ```bash
 root@benben:~# nvidia-smi -q –d CLOCK
 GPU 0000:63:00.0
@@ -77,6 +82,7 @@ Clocks
         Auto Boost                  : N/A
         Auto Boost Default          : N/A
 ```
+
 其他與 Clock 相關參數.
 <ul>
 	<li><strong>-ac , --applications-clocks= Specifies</strong> - clocks as a pair (e.g. 2000,800) that defines GPU's speed in MHz while running applications on a GPU.
@@ -89,9 +95,11 @@ Clocks
 </ul>
 
 <h3><strong>-d POWER</strong></h3>
+
 ```bash
 root@benben:~# nvidia-smi -q –d POWER
 ```
+
 與 power 相關參數使用.
 <ul>
 	<li><strong>nvidia-smi –pl N</strong> - Set power cap (maximum wattage the GPU will use)
@@ -102,6 +110,7 @@ root@benben:~# nvidia-smi -q –d POWER
 </ul>
 
 <h3><strong>--query-gpu</strong></h3>
+
 ```bash
 root@benben:~# nvidia-smi --format=csv --query-gpu=utilization.gpu,power.draw,temperature.gpu 
 utilization.gpu [%], power.draw [W], temperature.gpu
@@ -109,8 +118,10 @@ utilization.gpu [%], power.draw [W], temperature.gpu
 ```
 
 要長時間觀察可以加入 -l SEC (每 # 秒顯示一次)
+
 ```bash
 root@benben:~# nvidia-smi -l 5 --format=csv --query-gpu=utilization.gpu,power.draw,temperature.gpu 
 ```
+
 <strong>-l SEC</strong>
 每 # 秒顯示一次.
