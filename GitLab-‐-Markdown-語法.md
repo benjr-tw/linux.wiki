@@ -154,7 +154,7 @@ System.out.println("Hello Word");
 
 顯示結果
 
-[Link Text](Link Page)
+[Link Text](https://benjr.tw)
 
 ###Diagrams and flowcharts
 
