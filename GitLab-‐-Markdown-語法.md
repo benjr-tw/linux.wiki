@@ -108,7 +108,7 @@ System.out.println("Hello Word");
 + System.out.println("Hello Word");
 - System.out.println("Hello Word");
 ```
-```
+
 顯示結果
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown004.png?raw=true)
