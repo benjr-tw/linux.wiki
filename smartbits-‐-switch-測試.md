@@ -38,9 +38,10 @@ Switch 與 smartbits 所需的網路埠也一樣是兩個而實際的接圖如�
 
 在 smartWindow 中選擇要傳送的埠上按右鍵設定 Transmit Setup .因為是 SmartMetric Mode 這邊要新增傳送封包格式時只要選擇 "Add". 其中最主要的設定是 Frame Length 訊框長度.我把他設定為最長的訊框格式 1514 nytes (標準訊框最大可以為 1518 bytes - 4bytes,FCS:frame check sequence)
 
-![alt](https://github.com/benjr-tw/linux/blob/main/performance12.png?raw=true)![alt](https://github.com/benjr-tw/linux/blob/main/?raw=true)
+![alt](https://github.com/benjr-tw/linux/blob/main/performance12.png?raw=true)
 
 在 PC / Server 環境下當 Frame Length 過小容易造成 Buffer 一下就滿了,進而造成封包的遺失這樣在效能表現上反而無法達到最大值.所以在設定 Frame Length 使用了最大值.在 Frame 的定義如下,訊框大小除了資料 46bytes ~ 1500bytes 加上其他 header 就是 64 bytes ~ 1518bytes .
+
 ![alt](https://github.com/benjr-tw/linux/blob/main/frame.png?raw=true)
 
 
