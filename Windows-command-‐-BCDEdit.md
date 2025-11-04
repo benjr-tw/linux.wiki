@@ -220,9 +220,12 @@ bootmenupolicy          Standard
 ```
 
 新增加了 DebugEntry ,開機後可以看到.
-<a href="http://benjr.tw/wp-content/uploads/2018/09/BDEdit001.png"><img src="http://benjr.tw/wp-content/uploads/2018/09/BDEdit001.png" alt="" width="1440" height="900" class="alignnone size-full wp-image-100636" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/BDEdit001.png?raw=true)
+
 
 如果要把剛剛新增的 DebugEntry 改成為安全模式 (SafeMode) 開機,可以透過下面的方式. 
+
 ```bash
 C:\Windows\system32>bcdedit /set {28e2c37e-bceb-11e8-81e9-c62cf0e5dbde} safeboot Minimal
 The operation completed successfully.
