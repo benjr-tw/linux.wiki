@@ -154,7 +154,7 @@ System.out.println("Hello Word");
 
 顯示結果
 
-[Link Text](https://benjr.tw)
+[Hyper Link to benjr.tw](https://benjr.tw)
 
 ###Diagrams and flowcharts
 
@@ -176,6 +176,7 @@ graph TD;
   A-->C;
   B-->D;
   C-->D;
+
 ```
 
 更多關於 mermaid 請參考 - https://mermaid.js.org/intro/ 或是可以線上編輯 - https://mermaid.live/edit#
