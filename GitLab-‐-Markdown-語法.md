@@ -154,7 +154,7 @@ System.out.println("Hello Word");
 
 顯示結果
 
-![alt](https://github.com/benjr-tw/linux/blob/main/markdown005.png?raw=true)
+[Link Text](Link Page)
 
 ###Diagrams and flowcharts
 
@@ -190,6 +190,7 @@ graph TD;
 | $10                  | $10                  | $10             |
 | $1                   | $1                   | $1              |
 ```
+
 顯示結果
 
 | Markdown             | Simple               | Table           |
@@ -226,7 +227,7 @@ graph TD;
 
 顯示結果
 
-![1. Fruit
+1. Fruit
    * Apple
    * Orange
 
