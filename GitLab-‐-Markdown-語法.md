@@ -16,7 +16,7 @@ GitLab 的 Readme.md 或是 wiki 是使用 Markdown 語法來編輯,下面來看
 ## H2
 ###### H6
 
-### 斜體 與 粗體字
+### 斜體 (使用 \* 或是 \_) 與 粗體字
 
 ```bash
 *single asterisks*
