@@ -1,6 +1,6 @@
 GitLab 的 Readme.md 或是 wiki 是使用 Markdown 語法來編輯,下面來看一下常用的語法, 參考文章 https://gitlab.com/GammaRayStudio/DevDoc/-/blob/master/Markdown/002.markdown-tutor.md
 
-<h3><strong>HTML - H1 ~ H6</strong></h3>
+### HTML - H1 ~ H6
 
 使用 # (H1) , ## (H2) ... 依此類推
 
@@ -52,7 +52,7 @@ __double underscores__
 
 <strong>double underscores</strong>
 
-<h3><strong>Lists</strong></h3>
+### Lists
 有序清單使用數字+句點(.) , 無序清單直接使用星號(*),加號(+)或是減號(-)
 
 ```bash
@@ -69,7 +69,7 @@ __double underscores__
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown002.png?raw=true)
 
-<h3><strong>Task lists</strong></h3>
+### Task lists
 使用 + 符號 (階層最多兩層).
 
 ```bash
@@ -85,14 +85,14 @@ __double underscores__
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown003.png?raw=true)
 
-<h3><strong>分隔線</strong></h3>
+### 分隔線
 使用 3 個 - 符號 來表示分隔線.
 
 ```bash
 ---
 ```
 
-<h3><strong>區塊與程式碼</strong></h3>
+### 區塊與程式碼
 
 ```bash
 ```
@@ -113,20 +113,23 @@ System.out.println("Hello Word");
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown004.png?raw=true)
 
-<h3><strong>HyperLink</strong></h3>
+### HyperLink
 
 ```bash
 <https://gitlab.com/GammaRayStudio>
 ```
+
 或
+
 ```bash
 [Link Text](Link Page)
 ```
+
 顯示結果
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown005.png?raw=true)
 
-<h3><strong>Diagrams and flowcharts</strong></h3>
+###Diagrams and flowcharts
 
 ```bash
 ```mermaid
@@ -144,7 +147,7 @@ graph TD;
 
 更多關於 mermaid 請參考 - https://mermaid.js.org/intro/ 或是可以線上編輯 - https://mermaid.live/edit#
 
-<h3><strong>Table</strong></h3>
+### Table
 
 ```bash
 | Markdown             | Simple               | Table           |
@@ -158,7 +161,7 @@ graph TD;
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown007.png?raw=true)
 
-<h3><strong>image or video</strong></h3>
+### image or video
 上傳後的相片與影片尺寸可以透過 {width 與 height} 來設定.
 
 ```bash
@@ -166,7 +169,7 @@ graph TD;
 ![alt text](img/markdown_logo.png "Title Text"){width=75%}
 ```
 
-<h3><strong>綜合使用</strong></h3>
+### 綜合使用
 
 ```bash
 1. Fruit
