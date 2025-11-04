@@ -47,24 +47,4 @@ localhost | SUCCESS => {
 </li>
 </ul>
 
-實用上 Ansible 主要是可以透過定義 PlayBook 與 Inventery 來做大量部屬的,接著我們來看如何搭配這兩項來做 
-<ul>
-	<li>Connection methods - <a href="https://benjr.tw/106439" rel="noopener" target="_blank">https://benjr.tw/106439</a>
-基本上 Ansible 是透過 SSH 去遠端執行指令,但 SSH 需輸入帳號密碼,這邊可以先了解一下幾種連線設定的方式.
-</li>
-	<li>操作模式 Ad-Hoc 與 Playbook - <a href="https://benjr.tw/106364" rel="noopener" target="_blank">https://benjr.tw/106364</a>
-簡單看一下這兩種模式的使用方式.
-</li>
-	<li>PlayBook - <a href="https://benjr.tw/106386" rel="noopener" target="_blank">https://benjr.tw/106386</a>
-來看一下 Playbook 的用法.
-</li>
-	<li>Ansible 範例 – Chrony daemon - <a href="https://benjr.tw/106474" rel="noopener" target="_blank">https://benjr.tw/106474</a>
-來看一下如何自動化部署 Chrony (NTP 網路時間通訊協定服務).
-</li>
-	<li>host_vars 定義特定的變量 - <a href="https://benjr.tw/106481" rel="noopener" target="_blank">https://benjr.tw/106481</a>
-來看一下如何使用 host_vars 目錄來為每個節點定義特定的變量，並在 Playbook 中使用這些變量.
-</li>
-	<li>gather facts - <a href="https://benjr.tw/106493" rel="noopener" target="_blank">https://benjr.tw/106493</a>
-在執行 Ansible 時 會有一段是 Gathering Facts ,我們來看一下要如何應用這一塊.
-</li>
-</ul>
+實用上 Ansible 主要是可以透過定義 PlayBook 與 Inventery 來做大量部屬的
