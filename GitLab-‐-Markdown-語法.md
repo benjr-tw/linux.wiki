@@ -14,7 +14,7 @@ GitLab 的 Readme.md 或是 wiki 是使用 Markdown 語法來編輯,下面來看
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/markdown001.png?raw=true)
 
-<h3><strong>HTML - em & strong</strong></h3>
+### HTML - em & strong
 <ul>
 	<li>em 會使用斜體字來顯示
 </li>
