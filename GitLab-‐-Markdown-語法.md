@@ -169,15 +169,22 @@ graph TD;
 ```
 
 顯示結果
-
 ```mermaid
 graph TD;
   A-->B;
   A-->C;
   B-->D;
   C-->D;
-
 ```
+
+```mermaid
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
+```
+
 
 更多關於 mermaid 請參考 - https://mermaid.js.org/intro/ 或是可以線上編輯 - https://mermaid.live/edit#
 
