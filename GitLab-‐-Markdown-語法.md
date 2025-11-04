@@ -98,20 +98,15 @@ __double underscores__
 Text - 文字說明  
 \`\`\`  
 
+\`\`\`java  
+\/\/ Java Code  
+System.out.println("Hello Word");  
+\`\`\`
 
-```bash
-```java
-// Java Code 
-System.out.println("Hello Word");
-```
-```
-
-```bash
-```diff
-+ System.out.println("Hello Word");
-- System.out.println("Hello Word");
-```
-```
+`\`\`diff  
++ System.out.println("Hello Word");  
+- System.out.println("Hello Word");  
+\`\`\`
 
 顯示結果
 
