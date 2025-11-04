@@ -16,12 +16,7 @@ GitLab 的 Readme.md 或是 wiki 是使用 Markdown 語法來編輯,下面來看
 ## H2
 ###### H6
 
-### HTML - em & strong
-<ul>
-	<li>em 會使用斜體字來顯示
-</li>
-	<li>strong 會使用粗體字來顯示</li>
-</ul>
+### 斜體 與 粗體字
 
 ```bash
 *single asterisks*
@@ -33,26 +28,13 @@ _single underscores_
 __double underscores__
 ```
 
-同 HTML 的
-
-```bash
-<em>single asterisks</em>
-
-<em>single underscores</em>
-
-<strong>double asterisks</strong>
-
-<strong>double underscores</strong>
-```
-
 顯示結果
-<em>single asterisks</em>
 
-<em>single underscores</em>
+_single underscores_
 
-<strong>double asterisks</strong>
+**double asterisks**
 
-<strong>double underscores</strong>
+__double underscores__
 
 ### Lists
 有序清單使用數字+句點(.) , 無序清單直接使用星號(*),加號(+)或是減號(-)
