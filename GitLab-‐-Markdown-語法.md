@@ -103,14 +103,25 @@ Text - 文字說明
 System.out.println("Hello Word");  
 \`\`\`
 
-`\`\`diff  
+\`\`\`diff  
 + System.out.println("Hello Word");  
 - System.out.println("Hello Word");  
 \`\`\`
 
 顯示結果
+```  
+Text - 文字說明  
+```  
 
-![alt](https://github.com/benjr-tw/linux/blob/main/markdown004.png?raw=true)
+```java  
+// Java Code  
+System.out.println("Hello Word");  
+```
+
+```diff  
++ System.out.println("Hello Word");  
+- System.out.println("Hello Word");  
+```
 
 ### HyperLink
 
