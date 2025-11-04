@@ -69,7 +69,13 @@ __double underscores__
 
 顯示結果
 
-![alt](https://github.com/benjr-tw/linux/blob/main/markdown002.png?raw=true)
+1. First ordered list item
+2. Another item
+   - Unordered sub-list.
+1. Actual numbers don't matter, just that it's a number
+   1. Ordered sub-list
+   1. Next ordered sub-list item
+4. And another item.
 
 ### Task lists
 使用 + 符號 (階層最多兩層).
@@ -85,7 +91,12 @@ __double underscores__
 
 顯示結果
 
-![alt](https://github.com/benjr-tw/linux/blob/main/markdown003.png?raw=true)
++ [X] To-Do1
+  + [X] Detail 1-1
+  + [X] Detail 1-2
+  + [ ] Detail 1-3
++ [ ] To-Do2
++ [ ] To-Do3
 
 ### 分隔線
 使用 3 個 - 符號 來表示分隔線.
@@ -93,6 +104,10 @@ __double underscores__
 ```bash
 ---
 ```
+
+顯示結果
+
+---
 
 ### 區塊與程式碼
 
