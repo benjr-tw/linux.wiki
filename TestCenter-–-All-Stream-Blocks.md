@@ -1,10 +1,3 @@
-前面設定好了
-<ul>
-	<li><strong>Install / Connect</strong> - <a href="http://benjr.tw/626" target="_blank">http://benjr.tw/626</a>
-</li>
-	<li><strong>All Devices (Hosts, Routers,...)</strong> - <a href="http://benjr.tw/4733" target="_blank">http://benjr.tw/4733</a></li>
-</ul>
-
 我們來設定 All Stream Blocks,在 All Stream Blocks 新增 Add... 設定,主要設定如下:
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/All_Stream_blocks01.png?raw=true)
@@ -60,13 +53,3 @@ frame 大小為 64bytes ~ 1518bytes(依據 data 大小來決定大小),標準訊
 </ul>
 
 接下來設定 All Traffic Generators
-
-<strong>後續的設定方式</strong>
-<ul>
-        <li><strong>All Traffic Generators</strong> - <a href="http://benjr.tw/5408" target="_blank">http://benjr.tw/5408</a></li>
-	<li><strong>All Traffic Analyzers</strong></li>
-        <li><strong>All Ports</strong></li>
-	<li><strong>Ports</strong></li>
-	<li><strong>Settings</strong></li>
-        <li><strong>Performance 網卡效能測試 (Wizards RFC2544)</strong> - <a href="http://benjr.tw/8385" target="_blank">http://benjr.tw/8385</a></li>
-</ul>
