@@ -146,23 +146,23 @@ Packets Sent Packets Received Retransmits Errors Avg. CPU %
      1948140            89900           0      0     94.620
 ```
 
-其他參數:
-<strong>-l &lt;Length of buffer&gt;</strong> &#91;default TCP: 64K, UDP: 128&#93;
-<strong>-n &lt;Number of buffers&gt;</strong> &#91;default: 20K&#93;
-<strong>-p &lt;port base&gt;</strong> &#91;default: 5001&#93;
-<strong>-sp</strong> Synchronize data ports, if used -p must be same on every instance.
-<strong>-to &lt;timeout&gt;</strong> in milliseconds. &#91;default: 600000&#93;
-<strong>-a &lt;outstanding I/O&gt;</strong> &#91;default: 2&#93;
-<strong>-rb &lt;Receive buffer size&gt;</strong> &#91;default: -1&#93;
-<strong>-sb &lt;Send buffer size&gt;</strong> , default: 0 with -a; 8K otherwise
-<strong>-ndl</strong> set TCP_NODELAY socket option
-<strong>-u</strong> UDP send / recv
-<strong>-w</strong> WSARecv / WSASend
-<strong>-d</strong> Verify Flag
-<strong>-cd &lt;Cool-down&gt;</strong> in seconds
-<strong>-wu &lt;Warm-up&gt;</strong> in seconds
-<strong>-v</strong> enable verbose mode
-<strong>-6</strong> enable IPv6 mode
-<strong>-wa</strong> Sets the WAIT_ALL flag when using recv or WSARecv functions
-<strong>-nic &lt;NIC IP&gt;</strong> Use NIC with &lt;NIC IP&gt; for sending data (sender only).
-<strong>-xml &#91;filename&#93;</strong> save XML output to a file, by default saves to xml.txt
+其他參數:  
+<strong>-l &lt;Length of buffer&gt;</strong> &#91;default TCP: 64K, UDP: 128&#93;  
+<strong>-n &lt;Number of buffers&gt;</strong> &#91;default: 20K&#93;  
+<strong>-p &lt;port base&gt;</strong> &#91;default: 5001&#93;  
+<strong>-sp</strong> Synchronize data ports, if used -p must be same on every instance.  
+<strong>-to &lt;timeout&gt;</strong> in milliseconds. &#91;default: 600000&#93;  
+<strong>-a &lt;outstanding I/O&gt;</strong> &#91;default: 2&#93;  
+<strong>-rb &lt;Receive buffer size&gt;</strong> &#91;default: -1&#93;  
+<strong>-sb &lt;Send buffer size&gt;</strong> , default: 0 with -a; 8K otherwise  
+<strong>-ndl</strong> set TCP_NODELAY socket option  
+<strong>-u</strong> UDP send / recv  
+<strong>-w</strong> WSARecv / WSASend  
+<strong>-d</strong> Verify Flag  
+<strong>-cd &lt;Cool-down&gt;</strong> in seconds  
+<strong>-wu &lt;Warm-up&gt;</strong> in seconds  
+<strong>-v</strong> enable verbose mode  
+<strong>-6</strong> enable IPv6 mode  
+<strong>-wa</strong> Sets the WAIT_ALL flag when using recv or WSARecv functions  
+<strong>-nic &lt;NIC IP&gt;</strong> Use NIC with &lt;NIC IP&gt; for sending data (sender only).  
+<strong>-xml &#91;filename&#93;</strong> save XML output to a file, by default saves to xml.txt  
