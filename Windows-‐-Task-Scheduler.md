@@ -11,7 +11,8 @@
 
 好問題什麼是 The environment is incorrect.(環境錯誤) 為了得到比較詳細的資訊,可以先把 Task scheduler 的 History 啟動.
 在 Task Scheduler (Local) / Task Scheduler Library / Microsoft / Windows / TaskScheduler 按右鍵 Enable All Tasks History
-<a href="http://benjr.tw/wp-content/uploads/2015/09/Task_Schedule001.png"><img src="http://benjr.tw/wp-content/uploads/2015/09/Task_Schedule001.png" alt="" width="1440" height="859" class="alignnone size-full wp-image-100495" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/Task_Scheduler001.png?raw=true)
 
 在 Task Scheduler 新增 Create New Task 時.
 <ol>
