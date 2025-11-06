@@ -15,6 +15,7 @@ Ubuntu 的 Desktop 版本就是 LiveCD ,這 Live CD 可以裝在 USB Key 隨身�
 第一步先做好你的 Ubuntu Live CD USB flash drive ,可以透過 Universal USB Installer (Windows) 或是 Startup Disk Creator (Linux) ,方式請參考 Ubuntu Live CD on USB flash drive - <a href="http://benjr.tw/1550" target="_blank">http://benjr.tw/1550</a>
 透過 Universal-USB-Installer 將 Live CD 轉換成 Ubuntu Live USB Drive 需要注意的是第四步.
 Step 4: Set a persistent file size for storing changes 設定預留 Ubuntu 的 root 空間大小. 一定要預留空間 (最大只能選擇到 4G) 
+
 ![alt](https://github.com/benjr-tw/linux/blob/main/parted01.png?raw=true)
 
 <ol>
