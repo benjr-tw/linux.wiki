@@ -1,5 +1,4 @@
-<strong>Software RAID
-Step 0:簡介</a>
+Step 0:簡介  
 Step 1:檢查你的系統是否有提供 mdadm(multiple devices admin) 工具  
 #rpm -aq | grep -i mdadm  
 Step 2:磁碟切割  
