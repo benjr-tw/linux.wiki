@@ -4,7 +4,7 @@ Step 1:檢查你的系統是否有提供 mdadm(multiple devices admin) 工具
 Step 2:磁碟切割  
 #fdisk /dev/sda1  
 Step 3: 建立 RAID  
-# mdadm --create /dev/md0 --level=raid5 --raid-devices=3 /dev/sd\{a,b,c\}1 --spare-devices=1 /dev/sdd1  
+# mdadm \-\-create /dev/md0 \-\-level=raid5 \-\-raid\-devices=3 /dev/sd\{a,b,c\}1 \-\-spare\-devices=1 /dev/sdd1  
 Step 4: 查看RAID狀態  
 # mdadm --detail /dev/md0  
 Step 5: RAID的配置文件  
