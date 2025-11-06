@@ -1,24 +1,14 @@
 Step 0:簡介  
 Step 1:檢查你的系統是否有提供 mdadm(multiple devices admin) 工具  
-#rpm -aq | grep -i mdadm  
 Step 2:磁碟切割  
-#fdisk /dev/sda1  
 Step 3: 建立 RAID  
-# mdadm \-\-create /dev/md0 \-\-level=raid5 \-\-raid\-devices=3 /dev/sd\{a,b,c\}1 \-\-spare\-devices=1 /dev/sdd1  
 Step 4: 查看RAID狀態  
-# mdadm --detail /dev/md0  
 Step 5: RAID的配置文件  
-#vi /etc/mdadm.conf  
 Step 6: 啟動停止RAID陣列  
-# mdadm --manage --stop /dev/md0  
-# mdadm --assemble --run /dev/md0  
 Step 7: RAID的管理  
-# mdadm /dev/md0 --add /dev/sdd1  
-# mdadm /dev/md0 --fail /dev/sdc1  
-# mdadm /dev/md0 --remove /dev/sdc1  
 Step 8: spare-group  
 Step 9: Multipath  
-#mdadm -C /dev/md0 --level=multipath --raid-devices=2 /dev/sda1 /dev/sdb1  
+
 
 <a id="s0" name="s0"></a><h3><strong>Step 0:簡介</strong></h3>
 如果你沒有錢買硬體的 RAID, Linux 提供了Software RAID ,可以將系統上有多顆硬碟組合起來成為 Software RAID,除了可以保護資料的安全也可以提昇資料讀寫的速度.下面是常見RAID的種類.
