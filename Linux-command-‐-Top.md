@@ -128,7 +128,3 @@ http://gentoo-wiki.com/FAQ_Linux_Memory_Management#The_difference_among_VIRT.2C_
 </ul>
 
 ![alt](https://github.com/benjr-tw/linux/blob/main/top06.png?raw=true)
-
-
-top 是個相當老的程式,現在有比較好用的 htop 可以選用,在 Ubuntu 可以透過 #apt-get install htop 即可下載.
-<a href="http://benjr.tw/wp-content/uploads/2013/09/htop01.png"><img class="alignnone size-full wp-image-56463" src="http://benjr.tw/wp-content/uploads/2013/09/htop01.png" alt="htop01" width="641" height="387" /></a>
