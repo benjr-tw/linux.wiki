@@ -33,7 +33,6 @@ PMBUS 的值在 Linux 下我們可以直接透過 I²C 的方式來讀取.關於
 
 轉換公式:
 X = Y·2<sup>N</sup> (N 為指數)
-<a href="http://benjr.tw/wp-content/uploads/2016/01/PMBUS02.png"><img src="http://benjr.tw/wp-content/uploads/2016/01/PMBUS02.png" alt="PMBUS02" width="61" height="28" class="alignnone size-full wp-image-94219" /></a>
 
 後面 11 bit (2的補數 (2's complement)) 為 Y
 前面 5 bit, (2的補數 (2's complement)) 為 N
