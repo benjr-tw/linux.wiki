@@ -3,7 +3,10 @@
 測試環境為 Edge-Core ES4650 (Power by Accton) Layer 3 Switch x 2.
 
 兩台 Switch 串在一起的埠,可以透過 Switch ACL 功能來把 DHCP 協定阻擋 ( Deny , Block) 起來即可.
-<a href="http://benjr.tw/wp-content/uploads/2018/10/Blcok_DHCP_67_68.png"><img src="http://benjr.tw/wp-content/uploads/2018/10/Blcok_DHCP_67_68.png" alt="" width="466" height="158" class="alignnone size-full wp-image-101093" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/Blcok_DHCP_67_68.png?raw=true)
+
+
 <h3><strong>Firewall configuration</strong></h3>
 需先把 Filter 功能打開,透過 Web 在 ES4650 / ACL configuration / Filter configuration / Firewall configuration / Switch firewall configuration / Packet filtering 設定為 Open (Firewall default action 預設為 accept),不然在 Attach ACL to port 會顯示以下的錯誤訊息.
 
