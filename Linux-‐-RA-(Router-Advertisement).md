@@ -113,7 +113,7 @@ Starting radvd:                                            [  OK  ]
 
 在 Ubuntu Netmanager 下關於 IPv6 的選項如下:
 
-![alt](https://github.com/benjr-tw/linux/blob/main/ubuntu_netmanager01.png"?raw=true)
+![alt](https://github.com/benjr-tw/linux/blob/main/ubuntu_netmanager01.png?raw=true)
 
 <ul>
  	<li><strong>Ignore</strong>
