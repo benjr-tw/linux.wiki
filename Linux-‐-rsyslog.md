@@ -1,5 +1,7 @@
 從 Ubuntu 11.04 (natty)之後的版本,就找不到 /var/log/messages ,因為原本的 syslog 變成了 rsyslog - RSYSLOG (rocket-fast system for log processing) .
+
 <img src="http://www.rsyslog.com/common/images/rsyslog-features-imagemap.png" width="780" height="587" class="aligncenter" />
+
 圖片出自於 http://www.rsyslog.com/
 
 rsyslog 檔案儲存在 /var/log/syslog ,RHEL / CentOS 6 ,7  使用 rsyslog 但保留一樣的檔案名稱 (/var/log/messages)
