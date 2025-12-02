@@ -233,7 +233,9 @@ MariaDB [testdb]> DESCRIBE employee1;
 ```
 
 在 phpMyAdmin 一樣可以設定,只要在 Index 欄位選取 "PRIMARY", 並勾選 A_I 欄即可
-<a href="http://benjr.tw/wp-content/uploads/2017/09/mysql_auto_increment01.png"><img src="http://benjr.tw/wp-content/uploads/2017/09/mysql_auto_increment01.png" alt="" width="702" height="128" class="alignnone size-full wp-image-98893" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/mysql_auto_increment01.png?raw=true)
+
 </li>
 	<li><strong>Unique</strong>
 Unique Key (唯一鍵) 不能重覆,但是可以為 null (空).
@@ -322,8 +324,10 @@ MariaDB [testdb]> DESCRIBE employee1;
 | JobTitle | char(20)     | YES  |     | NULL    |                |
 | ID       | smallint(11) | NO   | PRI | NULL    | auto_increment |
 +----------+--------------+------+-----+---------+----------------+
-4 rows in set (0.002 sec)--------+-------+
+4 rows in set (0.002 sec)
+--------+-------+
 3 rows in set (0.00 sec)
 ```
+
 </li>
 </ul>
