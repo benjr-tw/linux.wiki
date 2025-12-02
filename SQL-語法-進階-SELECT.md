@@ -47,6 +47,7 @@ SELECT 可以透過 [WHERE] [GROUP BY] [HAVING] [ORDER BY] [LIMIT] 來對查詢�
 <h3><strong>SELECT FROM</strong></h3>
 <strong>SELECT</strong> : 需指定欄位 , * 表示顯示資料表所有的資料, 當指定欄位時可以搭配 All (所有資料) 與 DISTINCT (只顯示不重覆的內.
 <strong>FROM</strong> : 資料庫名稱.
+
 ```bash
 MariaDB [testdb]> SELECT * FROM employee;
 +------+---------+-----------------+--------+
