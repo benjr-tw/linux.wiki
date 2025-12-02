@@ -89,12 +89,14 @@ eth1      Link encap:Ethernet  HWaddr 90:FB:A6:76:2B:81
           RX bytes:18070420 (17.2 MiB)  TX bytes:84763055 (80.8 MiB)
           Memory:fbb40000-fbb60000
 ```
+
 <strong>inet6 addr: 3ffe:501:ffff:100::1/64</strong>
 IPv6 的位址長度為 128 位元,所以可以簡寫而規則如下:
 每 32Bit 如開頭之4bit表示為0,即可省略,若32Bit全為0,則可簡寫為0
 若連續完整之32Bit段落皆為 0000, 則可全省略,簡寫為::,但以一次為限.
 
 沒有正確設定好 IPv6 位址,在啟動 DHCPv6 時 /var/log/messages 會出現以下的錯誤訊息.
+
 ```bash
 dhcpd: No subnet6 declaration for eth1 (fe80::92fb:a6ff:fe76:2b81).
 dhcpd: ** Ignoring requests on eth1.  If this is not what
@@ -105,8 +107,10 @@ dhcpd:
 dhcpd:
 dhcpd: Not configured to listen on any interfaces!
 ```
+
 </li>
  	<li>在 RHEL6 下 DHCPv6 server 預設設定檔位置位於 /etc/dhcp/dhcpd6.conf 不過預設是沒這個檔案的.我們可以從 /usr/share/doc/dhcp-&lt;version&gt;/dhcpd6.conf.sample 找到這一個 sample 檔案,不過檔案內容也頗多.
+
 ```bash
 [root@benjr Desktop]# vi /etc/dhcp/dhcpd6.conf
 # Server configuration file example for DHCPv6
@@ -163,33 +167,51 @@ subnet6 3ffe:501:ffff:100::/64 {
         prefix6 3ffe:501:ffff:100:: 3ffe:501:ffff:111:: /64;
 }
 ```
+
 <ul>
 	<li><strong>dhcpv6-lease-file-name "/var/lib/dhcpd/dhcpd6.leases";</strong>
 預設 dhcpv6 客戶端釋放出去的 IP 位置檔案儲存在 /var/lib/dhcpd/dhcpd6.leases.
 </li>
 	<li><strong>subnet6 3ffe:501:ffff:100::/64 {</strong>
-```bashrange6 3ffe:501:ffff:100::10 3ffe:501:ffff:100::11;```
+
+```bash
+range6 3ffe:501:ffff:100::10 3ffe:501:ffff:100::11;
+```
+
 預設只有兩個 IPV6 的位址可以給,需要手動更改一下.
-```bashrange6 3ffe:501:ffff:100::10 3ffe:501:ffff:100::250;```
+
+```bash
+range6 3ffe:501:ffff:100::10 3ffe:501:ffff:100::250;
+```
 
 如果 Clients 只需要暫時 IP 位址  (temporary addresses) 可以給 /64 prefix #  (應用參考 RFC 4941)
-```bashrange6 3ffe:501:ffff:100:: temporary;```
+
+```bash
+range6 3ffe:501:ffff:100:: temporary;
+```
+
 <strong>prefix</strong>
 IPv6 的位址長度為 128 位元,是由兩部分的位址組成, 網路位址(Network Prefix) + 主機位址(Host ID),而這 Prefix 就類似於 IPv4 的 Netmask.以 Prefix 64 為例 (寫法為 /64 ) 就代表128位元的位址中,前 64 位元為網路位址(Network Prefix) .
 
 一樣只給 /64 prefixes (應用參考 RFC 3633)
-```bashprefix6 3ffe:501:ffff:100:: 3ffe:501:ffff:111:: /64;```
+
+```bash
+prefix6 3ffe:501:ffff:100:: 3ffe:501:ffff:111:: /64;
+```
+
 </li>
 </ul>
 
 </li>
 <li>
 系統預設啟動 DHCP 服務是使用 eth0,如果你想使用其他的網路裝置時,你就需要在 /etc/sysconfig/dhcpd6 這裡特別來指定
+
 ```bash
 [root@benjr ~]# vi /etc/sysconfig/dhcpd6
 # Command line options here
 DHCPDARGS=eth1
 ```
+
 </li>
  	<li>立即啟動 DHCPv6 服務, 使用指令 /sbin/service dhcpd6 start.並讓 DHCPv6 可以在開機時啟動.
 ```bash
@@ -198,12 +220,14 @@ DHCPDARGS=eth1
 ```
 
 使用者就可以透過 NetworkManager 或是 #dhclient 指令來獲取 IPv6 .
+
 ```bash
 [root@benjr Desktop]# tcpdump ip6
 01:28:43.281554 IP6 fe80::221:5eff:fe67:175e.dhcpv6-client > ff02::1:2.dhcpv6-server dhcp6 solicit
 ```
 
 我同事試過需要關閉 ip6tabels , 預設會擋到 port 546 與 547 (客戶端主要使用 UDP port 546 而服務器端使用 UDP port 547)
+
 ```bash
 [root@benjr Desktop]# service ip6tables stop
 [root@benjr Desktop]# ip6tables -L
@@ -216,6 +240,7 @@ DHCPDARGS=eth1
 NetworkManager 不使用 RA 的方式,須透過 DHCPv6 來得到 IPv6 位址 (stateful configuration).
 
 正確就會看到 IPV6 位址
+
 ```bash
 [root@benjr Desktop]# ifconfig eth0
 eth0      Link encap:Ethernet  HWaddr 00:1a:64:22:04:83  
@@ -229,6 +254,7 @@ eth0      Link encap:Ethernet  HWaddr 00:1a:64:22:04:83
           RX bytes:14871863 (14.8 MB)  TX bytes:537702 (537.7 KB)
           Interrupt:17 
 ```
+
 <ol>
 	<li><strong>IPV4</strong>
 inet addr:172.16.0.82  Bcast:172.16.0.255  Mask:255.255.255.0
