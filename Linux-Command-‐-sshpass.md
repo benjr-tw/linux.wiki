@@ -135,7 +135,9 @@ localhost.localdomain
 [root@localhost ~]# echo $SSHPASS
 111111
 [root@localhost ~]# sshpass -e ssh root@192.168.95.150 "hostname"
-localhost.localdomain```
+localhost.localdomain
+```
+
 </li>
 可以將 export SSHPASS='111111' 寫入 /etc/profile 檔案,這樣重開機就不需要重新設定了.
 </ul>
