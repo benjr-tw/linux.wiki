@@ -318,7 +318,9 @@ Disabled
 
 </li>
 	<li><strong>設定</strong>
-<a href="https://benjr.tw/wp-content/uploads/2020/03/vm_option.png"><img src="https://benjr.tw/wp-content/uploads/2020/03/vm_option.png" alt="" width="759" height="734" class="alignnone size-full wp-image-106411" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/vm_option.png?raw=true)
+
 </li>
 </ul>
 
