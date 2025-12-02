@@ -115,6 +115,7 @@ IF-MIB::ifInBroadcastPkts.2 = Counter32: 0
 ```
 
 <strong>snmpbulkwalk</strong>
+
 ```bash
 [root@localhost ~]# snmpbulkwalk -v 2c -c public 192.168.95.137 ifName
 IF-MIB::ifName.1 = STRING: lo
@@ -128,6 +129,7 @@ IF-MIB::ifName.4 = STRING: virbr0-nic
 <h3><strong>OID (Object Identifier)</strong></h3>
 剛剛透過指令查詢出來的數值都有對應的 OID ,那怎麼查詢 OID ?
 OID 為樹狀結構,以前面看網卡的例子,透過 snmpwalk -Of 以及 -On 就可以自行查詢.
+
 ```bash
 [root@localhost ~]# snmpwalk -Of -v 2c -c public 192.168.95.137 ifName
 .iso.org.dod.internet.mgmt.mib-2.ifMIB.ifMIBObjects.ifXTable.ifXEntry.ifName.1 = STRING: lo
@@ -135,6 +137,7 @@ OID 為樹狀結構,以前面看網卡的例子,透過 snmpwalk -Of 以及 -On �
 .iso.org.dod.internet.mgmt.mib-2.ifMIB.ifMIBObjects.ifXTable.ifXEntry.ifName.3 = STRING: virbr0
 .iso.org.dod.internet.mgmt.mib-2.ifMIB.ifMIBObjects.ifXTable.ifXEntry.ifName.4 = STRING: virbr0-nic
 ```
+
 ```bash
 [root@localhost ~]# snmpwalk -On -v 2c -c public 192.168.95.137 ifName
 .1.3.6.1.2.1.31.1.1.1.1.1 = STRING: lo
@@ -142,6 +145,7 @@ OID 為樹狀結構,以前面看網卡的例子,透過 snmpwalk -Of 以及 -On �
 .1.3.6.1.2.1.31.1.1.1.1.3 = STRING: virbr0
 .1.3.6.1.2.1.31.1.1.1.1.4 = STRING: virbr0-nic
 ```
+
 參數:
 <ul>
 	<li><strong>-Of</strong> : Include the  full list of MIB objects.
@@ -149,6 +153,7 @@ OID 為樹狀結構,以前面看網卡的例子,透過 snmpwalk -Of 以及 -On �
 	<li><strong>-On</strong> : Displays the OID numerically.</li>
 </ul>
 使用一樣的參數來查詢與記憶體相關的 OID.
+
 ```bash
 [root@localhost ~]# snmpwalk -Of -v 2c -c public 192.168.95.137 mem
 .iso.org.dod.internet.private.enterprises.ucdavis.memory.memIndex.0 = INTEGER: 0
