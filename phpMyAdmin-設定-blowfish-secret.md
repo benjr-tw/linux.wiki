@@ -8,7 +8,9 @@ The configuration file now needs a secret passphrase (blowfish_secret).
 設定檔案需要設定一組加密密碼 (blowfish_secret).
 ```
 
-<a href="http://benjr.tw/wp-content/uploads/2017/08/phpMyAdmin02.png"><img src="http://benjr.tw/wp-content/uploads/2017/08/phpMyAdmin02.png" alt="" width="710" height="50" class="alignnone size-full wp-image-98011" /></a>
+![alt](https://github.com/benjr-tw/linux/blob/main/phpMyAdmin02.png?raw=true)
+
+
 或是
 
 ```bash
