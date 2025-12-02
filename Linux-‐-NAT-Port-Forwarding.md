@@ -8,7 +8,9 @@
 </ol>
 
 目的是把 Web Server IP:Port 192.168.31.131:80 NAT Port Forwarding 到 192.168.88.128:80 如下圖.
-<a href="http://benjr.tw/wp-content/uploads/2021/12/nat.png"><img src="http://benjr.tw/wp-content/uploads/2021/12/nat.png" alt="" width="963" height="337" class="alignnone size-full wp-image-104006" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/nat.png?raw=true)
+
 
 <H3><strong>192.168.31.131</strong></H3>
 安裝 Apache Web Server . 
