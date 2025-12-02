@@ -3,6 +3,7 @@
 Ubuntu 14.04 版本是採用 upstart 請自行參考 <a href="http://benjr.tw/38611" target="_blank" rel="noopener noreferrer">http://benjr.tw/38611</a>, Ubuntu upstart 指令請參考 initctl - <a href="http://benjr.tw/94015" target="_blank" rel="noopener noreferrer">http://benjr.tw/94015</a> 來作控制.
 
 從 RedHat / CentOS 7 之後 #service , #chkconfig 就沒有辦法管理 systemd 所啟動的服務.相關的指令要從新學習了,使用 #chkconfig 系統也會提示要改用 #systemctl 來控制跟 systemd 所啟動的服務.
+
 ```bash
 [root@localhost ~]# chkconfig
 
@@ -20,6 +21,7 @@ rhnsd           0:off   1:off   2:on    3:on    4:on    5:on    6:off
 ```
 
 第一次接觸 #systemctl (同 #systemctl list-units)會嚇一跳,訊息也太多了吧! 可以使用 #grep 搜尋你要找的服務. 
+
 ```bash
 [root@localhost ~]# systemctl 
   UNIT                               LOAD      ACTIVE SUB       DESCRIPTION
@@ -29,7 +31,9 @@ rhnsd           0:off   1:off   2:on    3:on    4:on    5:on    6:off
   sys-devices-pci0000:00-0000:00:10.0-host0-target0:0:0-0:0:0:0-block-sda-sda2.device loaded  
 ....
 ```
+
 透過 status 來觀看個別服務的狀態.
+
 ```bash
 [root@localhost ~]# systemctl status sshd
 ● sshd.service - OpenSSH server daemon
@@ -43,12 +47,14 @@ rhnsd           0:off   1:off   2:on    3:on    4:on    5:on    6:off
    CGroup: /system.slice/sshd.service
            └─1090 /usr/sbin/sshd -D -oCiphers=aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes256-ctr>
 ```
+
 loaded , active (running) 各代表什麼意思呢!!
 <strong>loaded</strong> 該服務是否被載入
 <strong>active (running)</strong> 該服務是否啟動 (目前服務的狀態)
 每一服務的狀態不太一樣,後面會透過不同的指令來觀看其狀態.
 
 剛剛的指令並看不出來那些服務在開機時會被啟動,需要其他參數 list-unit-files 來查看.
+
 ```bash
 [root@localhost ~]# systemctl list-unit-files
 UNIT FILE                                   STATE
@@ -69,6 +75,7 @@ arp-ethers.service                          disabled
 auditd.service                              enabled
 ....
 ```
+
 左邊的 <strong>UNIT FILE</strong> 是指查看 /usr/lib/systemd/system/ 內關於 systemd 的設定檔案 (因為我們用的參數是 list-unit-files)
 
 右邊的是 <strong>STATE</strong> 有三種狀態
@@ -78,6 +85,7 @@ auditd.service                              enabled
 	<li><strong>disabled</strong> - 開機時不被執行.
 </li>
 	<li><strong>static</strong> - 無法 enable 需要由 enabled 的服務 daemon 來決定這一些相依性的服務 daemon 需要被執行.我們可以透過 #systemctl list-dependencies 指令來看相依性.
+
 ```bash
 [root@localhost ~]# systemctl list-dependencies
 default.target
@@ -98,6 +106,7 @@ default.target
 │ │ └─system.slice
 .....
 ```
+
 </li>
 </ul>
 
@@ -109,6 +118,7 @@ default.target
 </li>
 	<li><strong>#systemctl list-jobs</strong>      :List jobs
 檢視哪些服務正在跑或是等待.
+
 ```bash
 [root@localhost ~]# systemctl list-jobs
     JOB UNIT         TYPE  STATE
@@ -116,6 +126,7 @@ default.target
 
 1 jobs listed.
 ```
+
 </li>
 </ul>
 
@@ -131,6 +142,7 @@ default.target
 </li>
 </ul>
 首先來看看服務 daemon 的狀態 status
+
 ```bash
 [root@localhost ~]# systemctl status NetworkManager
 NetworkManager.service - Network Manager
@@ -153,9 +165,11 @@ Jan 26 22:06:59 localhost.localdomain NetworkManager[2359]: <info>  (enp0s3):...
 Jan 26 22:06:59 localhost.localdomain dhclient[2367]: bound to 192.168.42.172...
 Hint: Some lines were ellipsized, use -l to show in full.
 ```
+
 狀態可以分為兩區,服務狀態與服務狀態的訊息(還可以透過參數 -l 來查看所有的訊息)
 
 透過參數 is-enabled 來看服務 daemon 的開機時是否啟動.
+
 ```bash
 [root@localhost ~]# systemctl is-enabled NetworkManager
 enabled
