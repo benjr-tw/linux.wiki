@@ -27,7 +27,8 @@ Created symlink from /etc/systemd/system/multi-user.target.wants/httpd.service t
            └─6423 /usr/sbin/httpd -DFOREGROUND
 ```
 
-<a href="http://benjr.tw/wp-content/uploads/2013/09/Apache001.png"><img src="http://benjr.tw/wp-content/uploads/2013/09/Apache001.png" alt="" width="1243" height="728" class="alignnone size-full wp-image-97754" /></a>
+![alt](https://github.com/benjr-tw/linux/blob/main/Apache001.png?raw=true)
+
 如果連不上請先確一下 Firewall 的狀態.
 
 ```bash
@@ -64,7 +65,6 @@ Apache 預設不使用 .htaccess 做設定,先確認 Apache 網頁資料夾 (預
            ├─9888 /usr/sbin/httpd -DFOREGROUND
            └─9889 /usr/sbin/httpd -DFOREGROUND
 ```
-
 
 <h3><strong>建立 Apache Basic Authentication 所需的使用者帳號與密碼</strong></h3>
 這邊使用的是 Apache Basic Authentication , 使用者帳號與密碼皆寫在檔案中,需透過指令 #htpasswd 來建立.
@@ -136,6 +136,7 @@ Require valid-user
 
 <h3><strong>測試與除錯</strong></h3>
 再次登入網站就需要輸入帳號及密碼了.
-<a href="http://benjr.tw/wp-content/uploads/2019/06/ApacheBasicAuthentication001.png"><img src="http://benjr.tw/wp-content/uploads/2019/06/ApacheBasicAuthentication001.png" alt="" width="459" height="191" class="alignnone size-full wp-image-101683" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/ApacheBasicAuthentication001.png?raw=true)
 
 有錯誤發生時,請先檢視 /var/log/httpd/ /var/log/httpd/error_log 及 /var/log/httpd/access_log
