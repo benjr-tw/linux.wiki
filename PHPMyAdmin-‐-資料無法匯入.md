@@ -20,7 +20,9 @@ No data was received to import. Either no file name was submitted, or the file s
 ```
 
 開啟你的網頁連上你 http://Host_IP/phpinfo.php ,如果 PHP 一切運作正常,可以找到跟上傳檔案大小相關的設定 post_max_size 與 upload_max_filesize.
-<a href="http://benjr.tw/wp-content/uploads/2018/12/wordpress_size001.png"><img src="http://benjr.tw/wp-content/uploads/2018/12/wordpress_size001.png" alt="" width="548" height="158" class="alignnone size-full wp-image-100936" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/wordpress_size001.png?raw=true)
+
 <ol>
 	<li>post_max_size - Local / Master Value 預設為 8M.
 post_max_size 是針對請求的整個主體的限制 (使用者可能一次上傳多個檔案)
@@ -88,6 +90,7 @@ This sets the maximum time in seconds a script is allowed to run before it is te
 </li>
 </ol>
 再次開啟你的網頁連上你 http://Host_IP/phpinfo.php ,檢視一下 post_max_size 與 upload_max_filesize 的 Local Value 設定都改成 1024M.
-<a href="http://benjr.tw/wp-content/uploads/2018/12/wordpress_size002.png"><img src="http://benjr.tw/wp-content/uploads/2018/12/wordpress_size002.png" alt="" width="548" height="158" class="alignnone size-full wp-image-100938" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/wordpress_size002.png?raw=true)
 
 CentOS 8 64bits 使用 Apache + php-fpm 設定方式請參考 - <a href="http://benjr.tw/102232" rel="noopener noreferrer" target="_blank">http://benjr.tw/102232</a>
