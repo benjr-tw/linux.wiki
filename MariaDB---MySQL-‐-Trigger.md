@@ -1,7 +1,9 @@
 測試環境為 CentOS 7 x86_64 (虛擬機)
 
 範例: 兩個 Table 表單用來記錄 1.貨物品項及其數量, 2.銷售員及其銷售貨物, 當表單 1 有更新時,須自動更新 (使用 Trigger) 到表單 2.
-<a href="http://benjr.tw/wp-content/uploads/2019/06/SQL_Trigger0013.png"><img src="http://benjr.tw/wp-content/uploads/2019/06/SQL_Trigger0013.png" alt="" width="920" height="342" class="alignnone size-full wp-image-102342" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/SQL_Trigger0013.png?raw=true)
+
 
 ```bash
 [root@localhost ~]# mysql -u root -p
