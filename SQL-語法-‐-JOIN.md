@@ -111,7 +111,9 @@ MariaDB [testdb]> SELECT * FROM staff;
 
 <h3><strong>JOIN</strong></h3>
 在 project 資料表中有 member 姓名,在 staff 也有員工姓名,兩者的資料表皆有相對應的資料時就可以透過 Join 的方式直接把資料 SELECT 出來.Join 有下面幾種方式.
-<a href="http://benjr.tw/wp-content/uploads/2019/08/sql_join00512.png"><img src="http://benjr.tw/wp-content/uploads/2019/08/sql_join00512.png" alt="" width="600" height="341" class="alignnone size-full wp-image-101955" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/sql_join00512.png?raw=true)
+
 <ul>
 	<li><strong>WHERE A=B</strong>
 利用 WHERE A=B 的指定方式查詢獲得 專案 A 與其成員和單位.
