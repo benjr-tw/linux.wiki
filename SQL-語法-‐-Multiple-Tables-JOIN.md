@@ -203,7 +203,9 @@ MariaDB [testdb]> SELECT * FROM dept;
 
 <h3><strong>JOIN</strong></h3>
 在 project 資料表中有 member 姓名,在 staff 也有員工姓名,在 staff 也有部門資料, dept 資料表中也有部門資料.相對應資料如下.
-<a href="http://benjr.tw/wp-content/uploads/2019/09/sqljoin00569.png"><img src="http://benjr.tw/wp-content/uploads/2019/09/sqljoin00569.png" alt="" width="1898" height="630" class="alignnone size-full wp-image-101960" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/sqljoin00569.png?raw=true)
+
 
 Multiple Tables JOIN 語法如下.
 
