@@ -1,18 +1,4 @@
 測試環境為 CentOS 8 x86_64 虛擬機.
-<ol>
-	<li><strong>字串函數 ( String Functions ) 與 型別轉換 </strong> - <a href="http://benjr.tw/102953" rel="noopener noreferrer" target="_blank">http://benjr.tw/102953</a>
-</li>
-	<li><strong>數字函數 (Numeric Functions)</strong> - 這邊介紹.
-</li>
-	<li><strong>日期與時間函數 (Date & Time Functions)</strong> - <a href="http://benjr.tw/102964" rel="noopener noreferrer" target="_blank">http://benjr.tw/102964</a>
-</li>
-	<li><strong>資訊函數 (Information Functions)</strong> - <a href="http://benjr.tw/102961" rel="noopener noreferrer" target="_blank">http://benjr.tw/102961</a>
-</li>
-	<li><strong>GROUP BY 函數 (Aggregate Functions)</strong> - <a href="http://benjr.tw/102967" rel="noopener noreferrer" target="_blank">http://benjr.tw/102967</a>
-</li>
-	<li><strong>流程控制函數 (Control Flow Functions)</strong> - <a href="http://benjr.tw/102747" rel="noopener noreferrer" target="_blank">http://benjr.tw/102747</a>
-</li>
-</ol>
 
 先建立一個測試用資料庫 (testdb) , 與 tables (employee) ,下面範例會使用到 . 格式為 K1 int(11) – auto_increment & PRIMARY KEY , Name char(20), Dept char(20), jobTitle char(20) ,email char(30) 以及 Salary int(11).
 
