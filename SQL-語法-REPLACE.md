@@ -155,11 +155,3 @@ MariaDB [testdb]> SELECT * FROM employee;
 ```bash
 [root@localhost ~]# mysql -u root -p111111 -e "LOAD DATA INFILE '/etc/salary2019Q4' REPLACE INTO TABLE testdb.employee FIELDS TERMINATED BY ',' ENCLOSED BY '\"' LINES TERMINATED BY '\n' (UserID ,Name ,Dept ,JobTitle ,Salary) ;"
 ```
-
-
-<h3><strong>PHPMyAdmin</strong></h3>
-如果不想用指令,可以用 PHPMyAdmin - <a href="http://benjr.tw/97834" rel="noopener noreferrer" target="_blank">http://benjr.tw/97834</a> 來轉換.
-
-選擇 CSV – 用逗號 (,) 將值隔開的檔案格式 (在 Microsoft Excel 或是 Linux 下的 LibreOffice 都可以直接將檔按轉換成 csv)
-
-勾選 使用檔案取代資料表資料 (Replace table data with file), 選擇 欄位分隔符號,內容分隔符號, 內容跳脫符號 ,如果在資料的第一行為資料表名稱時,需要勾選 檔案第一行包含資料表的欄位名稱 (若未選此項,首行將被認為是資料),按下執行即可完成匯入. 
