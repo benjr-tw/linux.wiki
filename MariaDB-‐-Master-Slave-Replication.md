@@ -5,7 +5,8 @@ Master 不是真的會把資料複製一份到 Slave，而是 Master 會把所�
 Slave 透過 IO Thread 的方式 ( IO Thread 會請 Master 發送 Binlog 有更新的部分,並儲存至 Slave 的 Relay Log ) 
 Slave 再透過 SQL Thread 讀取剛剛 IO Thread 儲存的 Relay Log 來執行有更新的部分(指令), 讓兩邊透過非同步的方式來同步資料.
 
-<a href="http://benjr.tw/wp-content/uploads/2019/11/MasterSlaveReplication.png"><img src="http://benjr.tw/wp-content/uploads/2019/11/MasterSlaveReplication.png" alt="" width="1512" height="706" class="alignnone size-full wp-image-102319" /></a>
+![alt](https://github.com/benjr-tw/linux/blob/main/MasterSlaveReplication.png?raw=true)
+
 圖片出自於 - https://gilbertasm.github.io/mysql/2018/04/15/understanding-mysql-replication-coordinates.html
 
 Master Slave Replication 主要也只是避免資料庫遺失 (或是分散 SELECT 等讀取資料的指令到 Slave 來處理),如果想要做到 分散 處理,這時候需要透過 MariaDB Galera Cluster + HAProxy ,請參考 - <a href="http://benjr.tw/95536" rel="noopener noreferrer" target="_blank">http://benjr.tw/95536</a>
