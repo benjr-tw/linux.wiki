@@ -90,7 +90,10 @@ This sets the maximum time in seconds a script is allowed to run before it is te
 </li>
 	<li>修改 .user.ini
 CentOS 8 採用 Apache + php-fpm 的方式.
-<a href="http://benjr.tw/wp-content/uploads/2019/11/CentOS8_Apache_php-fpm-.png"><img src="http://benjr.tw/wp-content/uploads/2019/11/CentOS8_Apache_php-fpm-.png" alt="" width="1890" height="326" class="alignnone size-full wp-image-102237" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/CentOS8_Apache_php-fpm-.png?raw=true)
+
+
 無法使用 /var/www/html/.htaccess 設定 php_value upload_max_filesize 20M 的方式來做,會出現以下的錯誤訊息.
 網頁:
 
