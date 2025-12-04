@@ -356,9 +356,12 @@ MariaDB [testdb]> SELECT @createSQL;
 
 </li>
 	<li>
+
 ```bash
 DROP TEMPORARY TABLE tmp;
 ```
 
-暫存表不用時要移除掉.</li>
+暫存表不用時要移除掉.
+
+</li>
 </ul>
