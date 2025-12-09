@@ -3,8 +3,8 @@
 主要想把 Microsoft Excel 轉成 MariaDB 的資料庫 ,Excel 檔案需事前先轉成 CSV 格式或是 OpenDocument .ods 檔案格式(建議),除了可以透過 Mysql 指令 外還可以透過 PHPMyAdmin - <a href="http://benjr.tw/97834" rel="noopener noreferrer" target="_blank">http://benjr.tw/97834</a> 來快速轉檔.
 
 LOAD DATA 語法如下：
-```
 
+```bash
 MariaDB [(none)]> HELP LOAD DATA;
 Name: 'LOAD DATA'
 Description:
@@ -29,8 +29,8 @@ LOAD DATA [LOW_PRIORITY | CONCURRENT] [LOCAL] INFILE 'file_name'
 
 
 以 Linux 的 /etc/passwd 為範例,可以利用 SQL 語法 LOAD DATA INFILE (Import) 來將檔案內容轉換成到資料庫.
-```
 
+```bash
 [root@localhost ~]# cat /etc/passwd 
 root:x:0:0:root:/root:/bin/bash
 bin:x:1:1:bin:/bin:/sbin/nologin
@@ -39,8 +39,8 @@ adm:x:3:4:adm:/var/adm:/sbin/nologin
 ```
 
 
-```
 
+```bash
 [root@localhost ~]# mysql -u root -p
 Enter password: 
 Welcome to the MariaDB monitor.  Commands end with ; or \g.
@@ -59,8 +59,8 @@ Database changed
 ```
 
 先將資料庫的資料表 (table) 建立好,欄位則是依據 passwd 格式所定 Username , Password , UID , GID , IDInfo , HomeDir , Shell.
-```
 
+```bash
 MariaDB [dbtest]> CREATE TABLE passwd ( Username VARCHAR(100) , Password VARCHAR(100) , UID INT(11) , GID INT(11) , IDInfo VARCHAR(100) , HomeDir VARCHAR(100) , Shell VARCHAR(100) );
 Query OK, 0 rows affected (0.05 sec)
 
@@ -80,16 +80,16 @@ MariaDB [dbtest]> DESCRIBE passwd;
 ```
 
 現在透過 SQL 語法 LOAD DATA INFILE 把 /etc/passwd 轉入到資料庫.
-```
 
+```bash
 MariaDB [dbtest]> LOAD DATA INFILE '/etc/passwd' INTO TABLE dbtest.passwd FIELDS TERMINATED BY ':' ENCLOSED BY '"' LINES TERMINATED BY '\n';
 Query OK, 46 rows affected, 10 warnings (0.00 sec)   
 Records: 46  Deleted: 0  Skipped: 0  Warnings: 10
 ```
 
 如果要指定欄位.
-```
 
+```bash
 MariaDB [dbtest]> LOAD DATA INFILE '/etc/passwd' INTO TABLE dbtest.passwd FIELDS TERMINATED BY ':' ENCLOSED BY '"' LINES TERMINATED BY '\n' (Username , Password , UID  , GID , IDInfo , HomeDir , Shell) ;
 ```
 
@@ -124,8 +124,8 @@ MariaDB [dbtest]> LOAD DATA INFILE '/etc/passwd' INTO TABLE dbtest.passwd FIELDS
 </ul>
 
 檢視一下,可以看到剛剛輸入的資料.
-```
 
+```bash
 MariaDB [dbtest]> SELECT * FROM dbtest.passwd LIMIT 5;
 +----------+----------+------+------+--------+----------------+---------------+
 | Username | Password | UID  | GID  | IDInfo | HomeDir        | Shell         |
@@ -141,14 +141,14 @@ MariaDB [dbtest]> SELECT * FROM dbtest.passwd LIMIT 5;
 
 
 這指令一樣可以直接在 Linux command Line 或是 Bash script 來執行 (需注意 ENCLOSED BY '"' 這個地方,因為 Linux script 無法直接使用 " 須以 \" 來表示).
-```
 
+```bash
 [root@localhost ~]# mysql -u root -p111111 -e "LOAD DATA INFILE '/etc/passwd' INTO TABLE dbtest.passwd FIELDS TERMINATED BY ':' ENCLOSED BY '\"' LINES TERMINATED BY '\n';"
 ```
 
 資料的確輸入了第二次.
-```
 
+```bash
 [root@localhost ~]# mysql -u root -p111111 -e "SELECT * FROM dbtest.passwd WHERE username='root';"
 +----------+----------+------+------+--------+---------+-----------+
 | Username | Password | UID  | GID  | IDInfo | HomeDir | Shell     |
@@ -160,8 +160,8 @@ MariaDB [dbtest]> SELECT * FROM dbtest.passwd LIMIT 5;
 
 
 下面我們來看一下一些比較特別的格式要怎麼處裡.
-```
 
+```bash
 [root@localhost ~]# vi /var/ftp/passwd1
 root:1:x:0:0:root:/root:/bin/bash
 root:2:x:0:0:root:/root:/bin/bash
@@ -173,16 +173,16 @@ daemon:x:2:2:daemon:/sbin:/sbin/nologin
 
 <h3><strong>ENCLOSED BY '"'</strong></h3>
 使用雙引號 (Double Quotes) "This is Text" 來表示裡面是一欄的資料.
-```
 
+```bash
 "root:1":x:0:0:root:/root:/bin/bash
 "root:2":x:0:0:root:/root:/bin/bash
 bin:x:1:1:bin:/bin:/sbin/nologin
 daemon:x:2:2:daemon:/sbin:/sbin/nologin
 ```
 
-```
 
+```bash
 MariaDB [dbtest]> TRUNCATE passwd;
 Query OK, 0 rows affected (0.017 sec)
 
@@ -205,16 +205,16 @@ MariaDB [dbtest]> SELECT * FROM passwd;
 
 <h3><strong>跳脫字元 (Escape Character)</strong></h3>
 使用預設的跳脫字元 (Escape Character) \ 避開 FIELDS TERMINATED BY ':' 的欄位分隔符號.
-```
 
+```bash
 root\:1:x:0:0:root:/root:/bin/bash
 root\:2:x:0:0:root:/root:/bin/bash
 bin:x:1:1:bin:/bin:/sbin/nologin
 daemon:x:2:2:daemon:/sbin:/sbin/nologin
 ```
 
-```
 
+```bash
 MariaDB [dbtest]> TRUNCATE passwd;
 Query OK, 0 rows affected (0.013 sec)
 
@@ -237,16 +237,16 @@ MariaDB [dbtest]> SELECT * FROM passwd;
 
 <h3><strong>自訂跳脫字元 (Escape Character)</strong></h3>
 前面使用預設的跳脫字元 (Escape Character) \ ,我們可以透過 ESCAPED BY '^' 自訂跳脫字元(需注意非所有字元皆可當自訂跳脫字元).
-```
 
+```bash
 root^:1:x:0:0:root:/root:/bin/bash
 root^:2:x:0:0:root:/root:/bin/bash
 bin:x:1:1:bin:/bin:/sbin/nologin
 daemon:x:2:2:daemon:/sbin:/sbin/nologin
 ```
 
-```
 
+```bash
 MariaDB [dbtest]> TRUNCATE passwd;
 Query OK, 0 rows affected (0.018 sec)
 
@@ -269,16 +269,16 @@ MariaDB [dbtest]> SELECT * FROM passwd;
 
 <h3><strong>Starting By</strong></h3>
 在 LINES STARTING BY 指定行開頭為特定字串,只需處理這些行的資料即可.
-```
 
+```bash
 user:root:x:0:0:root:/root:/bin/bash
 user:root:x:0:0:root:/root:/bin/bash
 bin:x:1:1:bin:/bin:/sbin/nologin
 daemon:x:2:2:daemon:/sbin:/sbin/nologin
 ```
 
-```
 
+```bash
 MariaDB [dbtest]> TRUNCATE passwd;
 Query OK, 0 rows affected (0.014 sec)
 
@@ -299,8 +299,8 @@ MariaDB [dbtest]> SELECT * FROM passwd;
 
 <h3><strong>IGNORE NUMBRT LINES</strong></h3>
 如果你要匯入的資料第一行是欄位名稱則可以使用 IGNORE 1 LINES (跳過第一行)
-```
 
+```bash
 Username:Password:UID:GID:IDInfo:HomeDir:Shell
 root:x:0:0:root:/root:/bin/bash
 root:x:0:0:root:/root:/bin/bash
@@ -308,8 +308,8 @@ bin:x:1:1:bin:/bin:/sbin/nologin
 daemon:x:2:2:daemon:/sbin:/sbin/nologin
 ```
 
-```
 
+```bash
 MariaDB [dbtest]> TRUNCATE passwd;
 Query OK, 0 rows affected (0.018 sec)
 
