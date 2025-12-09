@@ -37,7 +37,7 @@ INSERT INTO folks VALUES
   ('98', 'Sister Amy' , 20 , 30);
 ```
 
-<a href="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation.png"><img src="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation.png" alt="" width="640" height="298" class="alignnone size-full wp-image-103487" /></a>
+![alt](https://github.com/benjr-tw/linux/blob/main/rcte_computation.png?raw=true)
 
 
 ```bash
@@ -139,7 +139,9 @@ SELECT * FROM folks
 WHERE name = 'Alex'
 ```
 
-<a href="http://benjr.tw/wp-content/uploads/2021/04/rcte1.png"><img src="http://benjr.tw/wp-content/uploads/2021/04/rcte1.png" alt="" width="600" height="313" class="alignnone size-full wp-image-103489" /></a>
+![alt](https://github.com/benjr-tw/linux/blob/main/rcte1.png?raw=true)
+
+
 </li>
 	<li>第二段 SELECT 會得到 Alex 父母的資料.
 
@@ -150,7 +152,9 @@ WHERE
   f.id = a.father or f.id = a.mother
 ```
 
-<a href="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_2.png"><img src="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_2.png" alt="" width="600" height="320" class="alignnone size-full wp-image-103488" /></a>
+![alt](https://github.com/benjr-tw/linux/blob/main/rcte_computation_2.png?raw=true)
+
+
 <ul>
 	<li>FROM folks as f, ancestors AS a
 依據兩個 Table 來做 FROM folks as f(原本的資料) ancestors AS a(剛剛 SELECT Alex 的資料)
@@ -160,15 +164,26 @@ WHERE
 </ul>
 
 這時候 ancestors 資料表變成為 Alex 父母的資料.
-<a href="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_2b.png"><img src="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_2b.png" alt="" width="600" height="253" class="alignnone size-full wp-image-103491" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/rcte_computation_2b.png?raw=true)
+
 </li>
 	<li>RECURSIVE 會重覆第二段 SELECT 會拿 Alex 父母的資料去做比對.
-<a href="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_3.png"><img src="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_3.png" alt="" width="600" height="263" class="alignnone size-full wp-image-103492" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/rcte_computation_3.png?raw=true)
+
+
 這樣會查到 Alex 祖父母的資料.這時候 ancestors 資料表變成為 Alex 祖父母的資料.
-<a href="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_3b.png"><img src="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_3b.png" alt="" width="600" height="272" class="alignnone size-full wp-image-103493" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/rcte_computation_3b.png?raw=true)
+
+
 </li>
 	<li>RECURSIVE 會重覆第二段 SELECT 會拿 Alex 祖父母的資料去做比對,沒有資料後就停止 RECURSIVE .
-<a href="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_4.png"><img src="http://benjr.tw/wp-content/uploads/2021/04/rcte_computation_4.png" alt="" width="600" height="267" class="alignnone size-full wp-image-103494" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/rcte_computation_4.png?raw=true)
+
+
 </li>
 	<li>最後 UNION 這些資料.
 </li>
