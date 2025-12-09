@@ -44,7 +44,9 @@ MariaDB [(none)]> SHOW GLOBAL VARIABLES LIKE '%time_zone';
 要變更時區可以透過以下幾種方式.
 
 <h3><strong>變更 Linux 系統的時區</strong></h3>
-<a href="http://benjr.tw/wp-content/uploads/2022/02/timezone11.png"><img src="http://benjr.tw/wp-content/uploads/2022/02/timezone11.png" alt="" width="983" height="690" class="alignnone size-full wp-image-104088" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/timezone11.png?raw=true)
+
 
 ```bash
 [root@localhost ~]# timedatectl
@@ -84,7 +86,9 @@ MariaDB [(none)]> SHOW GLOBAL VARIABLES LIKE '%time_zone';
 
 
 奇怪 CST 是什麼時區.請參考 - https://www.worldtimebuddy.com/cst-to-pst-converter
-<a href="http://benjr.tw/wp-content/uploads/2022/02/timezone12.png"><img src="http://benjr.tw/wp-content/uploads/2022/02/timezone12.png" alt="" width="320" height="190" class="alignnone size-full wp-image-104090" /></a>
+
+![alt](https://github.com/benjr-tw/linux/blob/main/timezone12.png?raw=true)
+
 
 <h3><strong>暫時改變 MariaDB 時區</strong></h3>
 透過以下指令來變更卻遇到錯誤訊息.
