@@ -318,8 +318,9 @@ and the repository exists.
 
 <h3><strong>Gitea 遇過的問題</strong></h3>
 從 Gitlab 連線到 Gitea 抓取 repository 時出現以下的錯誤訊息.
+
 ```bash
 無法使用指定的URL：「Requests to the local network are not allowed 
 ```
 
-這是因為沒設定 Outbound requests(出站請求) , 請參考 <a href="https://benjr.tw/106010" rel="noopener" target="_blank">https://benjr.tw/106010</a> 步驟來設定.
+這是因為沒設定 Outbound requests(出站請求) 
