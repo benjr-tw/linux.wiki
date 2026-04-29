@@ -11,6 +11,7 @@ CentOS is an Enterprise Linux distribution based on the freely available sources
 
 <h3><strong>Repository</strong></h3>
 甚至於可以安裝 RHEL 但使用 CentOS 的 Repository,一般安裝好的 RHEL 需要到 Red Hat Subscription Management (以前稱為 RHN - Red Hat Network) 註冊後才能使用 RHEL 的 Repository.
+
 ```bash
 [root@localhost ~]# yum update
 Loaded plugins: product-id, refresh-packagekit, search-disabled-repos, security,
@@ -49,12 +50,14 @@ enabled=0
 ```
 
 或是
+
 ```bash
 [root@localhost ~]# vi /etc/yum/pluginconf.d/fastestmirror.conf
 enabled=0
 ```
 
 新增 任何名稱.repo (須以此結尾).
+
 ```bash
 [root@localhost ~]# vi /etc/yum.repos.d/CentOS-Base.repo
 [base]
@@ -87,6 +90,7 @@ enabled=1
 ```
 
 因為 CentOS 官方停止維護( CentOS to CentOS Stream - <a href="https://benjr.tw/104230" rel="noopener" target="_blank">https://benjr.tw/104230</a> ),需改 CentOS6 的 Yum 來源.
+
 ```bash
 [base]
 name=CentOS-6.10 - Base - vault.centos.org
@@ -133,9 +137,11 @@ gpgkey=http://vault.centos.org/RPM-GPG-KEY-CentOS-6
 
 
 還需要安裝 CentOS 的 GPG - GPG private signature 主要用意是檢查使用者下載的 RPM 檔是否遭到修改或已經毀壞.之後就可以使用 yum 了.
+
 ```bash
 [root@localhost ~]# rpm --import http://mirror.centos.org/centos/RPM-GPG-KEY-CentOS-6
 ```
+
 ```bash
 [root@localhost ~]# yum update
 Loaded plugins: fastestmirror, product-id, refresh-packagekit, search-disabled-repos, security, subscription-manager
@@ -155,10 +161,11 @@ updates/primary_db                                                              
 Resolving Dependencies
 --> Running transaction check
 ...
-```
+
 
 <h3><strong>CentOS7 Repository</strong></h3>
 新增 任何名稱.repo (須以此結尾).
+
 ```bash
 [root@localhost ~]# vi /etc/yum.repos.d/centos.repo
 [centos]
@@ -170,6 +177,7 @@ gpgkey=http://ftp.ksu.edu.tw/pub/CentOS/7.7.1908/isos/x86_64/RPM-GPG-KEY-CentOS-
 ```
 
 就可以利用 CentOS 的 Repository 來安裝所需工具,不建議使用 #yum update ,有可能在更新核心後造成無法開機的情況.
+
 ```bash
 [root@localhost ~]# yum repolist
 [root@localhost ~]# yum install net-tools
