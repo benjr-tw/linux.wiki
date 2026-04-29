@@ -162,7 +162,7 @@ updates/primary_db                                                              
 Resolving Dependencies
 --> Running transaction check
 ...
-
+```
 
 <h3><strong>CentOS7 Repository</strong></h3>
 新增 任何名稱.repo (須以此結尾).
