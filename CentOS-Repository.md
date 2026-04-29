@@ -44,6 +44,7 @@ Repository 最簡單的格式如下:
 
 <h3><strong>CentOS6 Repository</strong></h3>
 先停用 RHEL Repository 須將設定檔的 enabled 修改成為 0
+
 ```bash
 [root@localhost ~]# vi /etc/yum.repos.d/rhel-source.repo
 enabled=0
