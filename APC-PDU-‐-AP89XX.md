@@ -194,6 +194,7 @@ Rebooting...
 
 apc>
 ```
+
 怎麼透過遠端將連接到 APC PDU 機櫃式電源分配器的伺服器關閉(立即或是延遲)呢!可以透過下面幾種方式.
 <ul>
  	<li><strong>RJ-12 Serial Port Port , Telnet , SSH</strong>
@@ -258,9 +259,11 @@ iso(1).org(3).dod(6).internet(1).private(4).enterprises(1).apc(318).products(1).
 
 </li>
 	<li>Phase Amp Peak Load 
+
 ```bash
 # snmpget -v 1 -c private 172.16.0.6 1.3.6.1.4.1.318.1.1.26.6.3.1.10.1
 ```
+
 </li>
 	<li>Bank B1 Amp Load 
 ```bash
@@ -362,6 +365,7 @@ Login password or passphrase
 	<li><strong>-o, --action=&lt;action&gt;</strong>
 Fencing Action (Default Value: reboot),可用控制指令 on , off , reoot , status , list ,list-status , monitor , metadata , manpage , validate-all ,詳細說請使用 #man fence_apc</li>
 </ul>
+
 如果是要針對單一埠來操作,可以透過參數 -n .
 
 ```bash
@@ -375,5 +379,6 @@ Physical plug number or name of virtual machine This parameter is always require
 </ul>
 </li>
 </ul>
+
 詳細使用請參考 - http://www.serverspace.co.uk/blog/using-snmp-control-remote-apc-pdus
 部分 APC OID 資料 - http://www.apc.com/us/en/faqs/FA156179/
