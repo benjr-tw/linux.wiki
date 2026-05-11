@@ -1,7 +1,10 @@
-Linux 提供了4種自動化工作排程管理的服務,分別是 <strong>1.<a href="#cron">cron</a> 2.<a href="#at_batch">at</a> 3.<a href="#at_batch">batch</a> 以及 4.<a href="#anacron">anacron</a></strong>. 每一種的使用時機皆不相同, cron 適用於重複發生的工作,at 適用於某一特定時間一執行的工作而 batch 則當系統負載低於 0.8 時才會去執行排程的工作.anacron 只有在 cron 沒有完成排程內的工作時才會去完成 cron 沒做的工作.
+Linux 提供了4種自動化工作排程管理的服務,分別是 1.cron 2.at 3.batch 以及 4.anacron 
 
-<h3><strong><a name="cron">Cron</a></strong></h3>
+每一種的使用時機皆不相同, cron 適用於重複發生的工作,at 適用於某一特定時間一執行的工作而 batch 則當系統負載低於 0.8 時才會去執行排程的工作.anacron 只有在 cron 沒有完成排程內的工作時才會去完成 cron 沒做的工作.
+
+<h3><strong>Cron</strong></h3>
 從 RHEL / CentOS 6 之後 Cron 的自動執行固定時間週期 ( cron.daily , cron.hourly , cron.monthly , cron.weekly ) 有改變,請參考 <a href="http://benjr.tw/5712" rel="noopener noreferrer" target="_blank">http://benjr.tw/5712</a>
+
 <strong>Step 0:所需的套件</strong>
 如果要使用 cron 的服務,請先確定<strong> vixie-cron </strong>與<strong> crontabs</strong> 套件已經安裝,vixie-cron 套件主要提供以下兩個程式來完成自動化排程的工作.
 <ul>
@@ -94,7 +97,7 @@ user2
 
 設定存取權限後下次使用者就無法增加或刪除 cron 的內容.但是之前建立的還是會執行.
 
-<h3><strong><a name="at_batch">At &amp; Batch</a></strong></h3>
+<h3><strong>At &amp; Batch</strong></h3>
 <strong>Step 0:所需的套件</strong>
 如果要使用 at 的服務,請先確定 at 套件已經安裝,at 套件主要提供At 與 Batch兩種自動化工作排程.先確定 at 服務已經在啟動
 
@@ -165,7 +168,7 @@ user2
 
 設定存取權限後下次使用者就無法增加或刪除 at 的內容.但是之前建立的還是會執行.
 		
-<h3><strong><a name="anacron">anacron</a></strong></h3>
+<h3><strong>anacron</strong></h3>
 從 RHEL / CentOS 6 之後 anacron 的自動化執行有改變,請參考 <a href="http://benjr.tw/5712" rel="noopener noreferrer" target="_blank">http://benjr.tw/5712</a>
 <strong>Step 0:所需的套件</strong>
 如果要使用 anacron 的服務,請先確定 anacron 套件已經安裝,並確定 cron 服務已經在啟動.
