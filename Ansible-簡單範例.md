@@ -8,6 +8,7 @@ locatehost Control node ( Ansible 控制端 ) ->  locatehost Managed nodes ( 被
 
 <strong>安裝 Ansible</strong>
 官網是用 pip 來安裝 Ansible.
+
 ```bash
 [root@localhost ~]# yum install pip
 [root@localhost ~]# pip install ansible
@@ -15,6 +16,7 @@ locatehost Control node ( Ansible 控制端 ) ->  locatehost Managed nodes ( 被
 ```
 
 <strong>建立一個測試用的資料夾</strong>
+
 ```bash
 [root@localhost ~]# mkdir ansible_quickstart && cd ansible_quickstart
 [root@localhost ansible_quickstart]#
@@ -24,6 +26,7 @@ locatehost Control node ( Ansible 控制端 ) ->  locatehost Managed nodes ( 被
 <ul>
 	<li><strong>使用內建 command 模組</strong>
 後面接著想執行的指令即可.
+
 ```bash
 [root@localhost ansible_quickstart]# ansible localhost -m command -a "echo Hello World"
 [WARNING]: No inventory was parsed, only implicit localhost is available
@@ -35,6 +38,7 @@ Hello World
 </li>
 	<li><strong>使用內建 Ping 模組</strong>
 簡單測試一下,並使用系統提供的 ping 模組.
+
 ```bash
 [root@localhost ansible_quickstart]# ansible localhost -m ping
 [WARNING]: No inventory was parsed, only implicit localhost is available
@@ -43,6 +47,7 @@ localhost | SUCCESS => {
     "ping": "pong"
 }
 ```
+
 這個範例就是透過 Ansible ping 模組檢查 localhost 是否存在.
 </li>
 </ul>
