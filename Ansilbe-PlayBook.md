@@ -6,6 +6,7 @@ Ansible 架構分為 Control node ( Ansible 控制端) 與 Managed nodes (被 An
 
 <strong>安裝 Ansible</strong>
 官網是用 pip 來安裝 Ansible.
+
 ```bash
 [root@localhost ~]# yum install pip
 [root@localhost ~]# pip install ansible
@@ -16,6 +17,7 @@ Ansible 架構分為 Control node ( Ansible 控制端) 與 Managed nodes (被 An
 
 <h3><strong>範例1</strong></h3>
 透過 Managed Nodes 進行指定的動作 (Plays) 和任務 (Tasks) 依序做大量工作時需使用 Playbooks 的方式,以下定義了兩個 Task.
+
 ```bash
 [root@localhost ansible_quickstart]# vi local_playbook.yaml
 - name: My first play
@@ -28,6 +30,7 @@ Ansible 架構分為 Control node ( Ansible 控制端) 與 Managed nodes (被 An
      ansible.builtin.debug:
       msg: Hello world
 ```
+
 Note: 須注意 name 後面所接的名稱第一個字元須為大寫.
 
 這邊列了2個 Task 皆是使用內建的 模組.
@@ -41,6 +44,7 @@ debug 顯示訊息在 stdout
 </ul>
 
 透過程式去檢測 yaml 內容是否無誤.
+
 ```bash
 [root@localhost ansible_quickstart]# ansible-lint local_playbook.yaml
 
@@ -49,6 +53,7 @@ A new release of ansible-lint is available: 6.22.2 → 24.5.0
 ```
 
 執行.
+
 ```bash
 [root@localhost ansible_quickstart]# ansible-playbook local_playbook.yaml
 [WARNING]: No inventory was parsed, only implicit localhost is available
@@ -88,6 +93,7 @@ TASK [Print message] </strong>
 
 <h3><strong>範例2</strong></h3>
 參考範例 - https://hackmd.io/@blueskyson/learn-ansible#Lab-1-%E5%9C%A8-localhost-%E5%9F%B7%E8%A1%8C-Hello-World
+
 ```bash
 [root@localhost ansible_quickstart]# vi local_playbook2.yaml
 - name: Play with Ansible
@@ -102,6 +108,7 @@ TASK [Print message] </strong>
      ansible.builtin.debug:
       msg: "{{ output.stdout_lines }}"
 ```
+
 範例說明:
 有兩個 Task .
 <ul>
@@ -116,6 +123,7 @@ changed_when ?
 </ul>
 
 檢查 yaml 內容.
+
 ```bash
 [root@localhost ansible_quickstart]# ansible-lint local_playbook2.yaml
 
@@ -124,6 +132,7 @@ A new release of ansible-lint is available: 6.22.2 → 24.5.0
 ```
 
 執行結果
+
 ```bash
 [root@localhost ansible_quickstart]# ansible-playbook local_playbook2.yaml
 [WARNING]: No inventory was parsed, only implicit localhost is available
