@@ -210,6 +210,7 @@ phpMyAdmin 主要透過 PHP 的程式語言架構出來的,而 PHP 是一種直�
 
 </li>
 	<li><strong>CentOS 8</strong>
+
 CentOS 8 的 Apache, 預設使用 PHP-FPM 執行 PHP,需要額外啟動 PHP-FPM 服務.
 
 ```bash
