@@ -31,7 +31,7 @@ TLS 提供了 One-Way Authenticated (Server Only) 與 Two-Way (Mutually) Authent
 	<li>等到伺服器端,使用者端都有對稱式加密的鑰匙後,就使用這對稱式加密的鑰匙來進行接下來的資料傳送與交易.</li>
 </ol>
 
-測試環境為 CentOS 7 /8  x86_64 + Apache2 (虛擬機) , 使用 Ubuntu 16.04 x86_64 + Apache2 請參考 - <a href="http://benjr.tw/96655" rel="noopener noreferrer" target="_blank">http://benjr.tw/96655</a>
+測試環境為 CentOS 7 /8  x86_64 + Apache2 (虛擬機) 
 
 CentOS 6 方式也一樣,控制服務程式從 systemctl 改成 service 即可. 
 
