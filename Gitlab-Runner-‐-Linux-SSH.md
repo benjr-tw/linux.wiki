@@ -8,9 +8,6 @@
 </li>
 </ul>
 
-<h3><strong>安裝 GitLab ( 虛擬機 Ubuntu 22.04 Desktop )</strong></h3>
-關於 GitLab 的安裝請參考 - <a href="https://benjr.tw/105652" rel="noopener" target="_blank">https://benjr.tw/105652</a> , 並建立新使用者 ben .
-
 <h3><strong>安裝 GitLab CI Runner ( 虛擬機 Ubuntu 22.04 Desktop )</strong></h3>
 首先須建立 Runner (也就是上傳後的程式可以在哪邊環境來進行測試)
 <ul>
