@@ -2,9 +2,6 @@
 
 測試環境 Ubuntu 22.04 Desktop ( 虛擬機 IP:192.168.31.136 )
 
-<h3><strong>安裝 GitLab</strong></h3>
-關於 GitLab 的安裝請參考 - <a href="https://benjr.tw/105652" rel="noopener" target="_blank">https://benjr.tw/105652</a> , 並建立新使用者 ben .
-
 <h3><strong>GitLab CI Runner</strong></h3>
 首先須建立 Runner (也就是上傳後的程式可以在哪邊環境來進行測試)
 <ul>
