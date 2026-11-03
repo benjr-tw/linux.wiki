@@ -33,7 +33,7 @@ total 253632
 這樣就備份完成.
 </li>
 	<li><strong>Restore</strong> 
-如果是全新的系統,需先安裝好 Gitlab - <a href="https://benjr.tw/105652" rel="noopener" target="_blank">https://benjr.tw/105652</a> , 須注意安裝的版本需與 Backup 資料的 Gitlab 一致.
+如果是全新的系統,需先安裝好 Gitlab , 須注意安裝的版本需與 Backup 資料的 Gitlab 一致.
 
 需先將前面備份好了的 3個檔案複製到以下路徑.
 
