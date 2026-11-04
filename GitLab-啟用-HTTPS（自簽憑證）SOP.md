@@ -1,7 +1,7 @@
 AI 寫的
 ## 適用範圍與參數
 
-本 SOP 將 Omnibus 安裝的 GitLab 從 HTTP 改為 HTTPS，使用含 IP SAN 的自簽憑證。已於 GitLab 16.5.1（RHEL 系）實測可用。
+本 SOP 將安裝好的 GitLab 從 HTTP 改為 HTTPS，使用含 IP SAN 的自簽憑證。已於 GitLab 16.5.1（RHEL 系）實測可用。
 
 內網 IP 無法申請 Let's Encrypt，因此改用自簽憑證；若公司有內部 CA，可將 CA 簽發的憑證放在同樣路徑，其餘步驟不變。
 
