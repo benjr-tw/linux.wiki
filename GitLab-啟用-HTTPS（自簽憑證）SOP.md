@@ -1,9 +1,10 @@
 AI 寫的
+
 ## 適用範圍與參數
 
-本 SOP 將安裝好的 GitLab 從 HTTP 改為 HTTPS，使用含 IP SAN 的自簽憑證。已於 GitLab 16.5.1（RHEL 系）實測可用。
+本 SOP 將 Omnibus 安裝的 GitLab 從 HTTP 改為 HTTPS，使用自建內部根 CA 簽發、含 IP SAN 的伺服器憑證。已於 GitLab 16.5.1（RHEL 系）實測可用。
 
-內網 IP 無法申請 Let's Encrypt，因此改用自簽憑證；若公司有內部 CA，可將 CA 簽發的憑證放在同樣路徑，其餘步驟不變。
+內網 IP 無法申請 Let's Encrypt，因此自建內部根 CA；若公司已有正式內部 CA，可改用其簽發的伺服器憑證放在同樣路徑，其餘步驟不變。
 
 所有指令以 root 執行，開始前先設定參數（後續步驟都在同一個 shell 工作階段內執行）：
 
@@ -25,24 +26,62 @@ ip -4 addr | grep "${GITLAB_IP}"
 cp /etc/gitlab/gitlab.rb /etc/gitlab/gitlab.rb.bak.$(date +%Y%m%d)
 ```
 
-## 步驟二：產生自簽憑證
+## 步驟二：建立內部根 CA 並簽發伺服器憑證
 
-憑證必須帶 `subjectAltName`，只寫 CN 會被瀏覽器與 Git 拒絕。檔名用 `<IP>.crt` / `<IP>.key`，GitLab 會自動對應。
+採用「內部根 CA → 伺服器憑證」兩層架構。不要直接用 `openssl req -x509` 產生的自簽憑證當網站憑證：它帶有 `CA:TRUE`，Firefox 會以 `MOZILLA_PKIX_ERROR_CA_CERT_USED_AS_END_ENTITY` 拒絕。
+
+客戶端只需信任一次根 CA（`ASTL-RootCA.crt`）；之後伺服器憑證到期或換 IP，只要用同一個 CA 重簽（2b～2d），客戶端不必重新匯入。伺服器憑證的檔名用 `<IP>.crt` / `<IP>.key`，必須帶 `subjectAltName`。
+
+**2a. 建立內部根 CA（只需做一次，`ASTL-RootCA.key` 請妥善保管）**
 
 ```bash
 mkdir -p "${SSL_DIR}"
 chmod 755 "${SSL_DIR}"
+cd "${SSL_DIR}"
 
 openssl req -x509 -nodes -newkey rsa:4096 -days "${CERT_DAYS}" \
-  -keyout "${SSL_DIR}/${GITLAB_IP}.key" \
-  -out "${SSL_DIR}/${GITLAB_IP}.crt" \
-  -subj "/C=TW/O=ASTL/CN=${GITLAB_IP}" \
-  -addext "subjectAltName=IP:${GITLAB_IP}"
+  -keyout ASTL-RootCA.key -out ASTL-RootCA.crt \
+  -subj "/C=TW/O=ASTL/CN=ASTL Root CA"
+chmod 600 ASTL-RootCA.key
+```
 
-chmod 600 "${SSL_DIR}/${GITLAB_IP}.key"
+**2b. 產生伺服器金鑰與憑證請求**
 
-# 確認憑證內容
-openssl x509 -in "${SSL_DIR}/${GITLAB_IP}.crt" -noout -subject -enddate -ext subjectAltName
+```bash
+cd "${SSL_DIR}"
+openssl req -nodes -newkey rsa:2048 \
+  -keyout "${GITLAB_IP}.key" -out "${GITLAB_IP}.csr" \
+  -subj "/C=TW/O=ASTL/CN=${GITLAB_IP}"
+chmod 600 "${GITLAB_IP}.key"
+```
+
+**2c. 由根 CA 簽發伺服器憑證（825 天）**
+
+```bash
+cat > "${GITLAB_IP}.ext" <<EOF
+basicConstraints=critical,CA:FALSE
+keyUsage=critical,digitalSignature,keyEncipherment
+extendedKeyUsage=serverAuth
+subjectAltName=IP:${GITLAB_IP}
+EOF
+
+openssl x509 -req -in "${GITLAB_IP}.csr" \
+  -CA ASTL-RootCA.crt -CAkey ASTL-RootCA.key -CAcreateserial \
+  -out "${GITLAB_IP}.crt" -days 825 -extfile "${GITLAB_IP}.ext"
+```
+
+**2d. 檢查（應顯示 `OK`、`CA:FALSE` 與 IP SAN）**
+
+```bash
+openssl verify -CAfile ASTL-RootCA.crt "${GITLAB_IP}.crt"
+openssl x509 -in "${GITLAB_IP}.crt" -noout -subject -enddate -ext basicConstraints,subjectAltName
+```
+
+**2e. GitLab 主機本身信任根 CA**
+
+```bash
+cp "${SSL_DIR}/ASTL-RootCA.crt" /etc/pki/ca-trust/source/anchors/ASTL-RootCA.crt
+update-ca-trust
 ```
 
 ## 步驟三：修改 gitlab.rb
@@ -113,24 +152,26 @@ gitlab-rake gitlab:env:info | grep -E 'URL'
 
 ## 步驟六：周邊調整
 
-自簽憑證預設不被信任，且 URL 從 http 變成 https，以下項目都要更新。先把 `${SSL_DIR}/${GITLAB_IP}.crt` 複製到各客戶端。
+客戶端預設不信任內部 CA，且 URL 從 http 變成 https，以下項目都要更新。派發給客戶端的一律是根 CA `${SSL_DIR}/ASTL-RootCA.crt`（不是伺服器憑證），下列指令假設已將它複製到客戶端的當前目錄；在 GitLab 主機本機執行時，請改用完整路徑 `${SSL_DIR}/ASTL-RootCA.crt`。
 
 **Linux 客戶端（信任憑證）**
 
 ```bash
 # RHEL / Rocky / CentOS
-cp ${GITLAB_IP}.crt /etc/pki/ca-trust/source/anchors/gitlab-${GITLAB_IP}.crt
+cp ASTL-RootCA.crt /etc/pki/ca-trust/source/anchors/ASTL-RootCA.crt
 update-ca-trust
 
 # Debian / Ubuntu
-cp ${GITLAB_IP}.crt /usr/local/share/ca-certificates/gitlab-${GITLAB_IP}.crt
+cp ASTL-RootCA.crt /usr/local/share/ca-certificates/ASTL-RootCA.crt
 update-ca-certificates
 ```
+
+Firefox 需完全關閉再重開才會載入新的系統憑證；也可在 Firefox「設定 → 隱私權與安全性 → 檢視憑證 → 憑證機構 → 匯入」匯入 `ASTL-RootCA.crt`，並勾選「信任此 CA 以識別網站」。
 
 **Windows 客戶端**：將 `.crt` 匯入「受信任的根憑證授權單位」，再讓 Git 使用 Windows 憑證存放區：
 
 ```powershell
-Import-Certificate -FilePath .\<GITLAB_IP>.crt -CertStoreLocation Cert:\LocalMachine\Root
+Import-Certificate -FilePath .\ASTL-RootCA.crt -CertStoreLocation Cert:\LocalMachine\Root
 git config --global http.sslBackend schannel
 ```
 
@@ -144,8 +185,9 @@ git remote -v
 **GitLab Runner**
 
 ```bash
+# Runner 以 GitLab 主機名稱尋找憑證，檔名需為 <GITLAB_IP>.crt，內容放根 CA
 mkdir -p /etc/gitlab-runner/certs
-cp ${GITLAB_IP}.crt /etc/gitlab-runner/certs/${GITLAB_IP}.crt
+cp ASTL-RootCA.crt /etc/gitlab-runner/certs/${GITLAB_IP}.crt
 sed -i "s|url = \"http://${GITLAB_IP}|url = \"https://${GITLAB_IP}|" /etc/gitlab-runner/config.toml
 gitlab-runner restart
 gitlab-runner verify
@@ -166,7 +208,9 @@ grep -rIl "http://${GITLAB_IP}" /etc /opt /root /home 2>/dev/null
 | reconfigure 報錯 | 憑證或金鑰路徑、檔名與 IP 不一致 | `ls -l ${SSL_DIR}` 核對檔名 |
 | `gitlab-http.conf` 有 `listen *:443` 但 `ss` 看不到 | nginx 未重新載入 | `gitlab-ctl restart nginx` |
 | 本機正常、其他電腦連不上 | 防火牆未開 443 | `firewall-cmd --permanent --add-service=https` |
-| 客戶端 `SSL certificate problem` | 憑證未被信任，或缺 SAN | 依步驟六匯入憑證；以步驟二最後一行檢查 SAN |
+| 客戶端 `SSL certificate problem` | 憑證未被信任，或缺 SAN | 依步驟六匯入根 CA；以步驟 2d 檢查 SAN |
+
+Firefox 顯示 `MOZILLA_PKIX_ERROR_CA_CERT_USED_AS_END_ENTITY`：伺服器憑證是帶 `CA:TRUE` 的自簽憑證。依步驟二改由根 CA 簽發（`CA:FALSE`），執行 `gitlab-ctl hup nginx`，客戶端改信任根 CA 後重開 Firefox。
 
 常用診斷指令：
 
@@ -191,4 +235,4 @@ tar czf /root/gitlab-config-$(date +%Y%m%d).tgz \
   /etc/gitlab/gitlab.rb /etc/gitlab/gitlab-secrets.json "${SSL_DIR}"
 ```
 
-憑證到期日可用 `openssl x509 -in "${SSL_DIR}/${GITLAB_IP}.crt" -noout -enddate` 查詢。更換憑證時重跑步驟二，再執行 `gitlab-ctl hup nginx`，並重新派發給客戶端與 Runner。
+憑證到期日可用 `openssl x509 -in "${SSL_DIR}/${GITLAB_IP}.crt" -noout -enddate` 查詢。伺服器憑證到期或換 IP 時重跑步驟 2b～2d，再執行 `gitlab-ctl hup nginx`；根 CA 不變時，客戶端與 Runner 不需重新匯入。`ASTL-RootCA.key` 已包含在上述備份中，請限制存取權限。
